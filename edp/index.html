@@ -422,7 +422,7 @@
       <div class="field"><label for="loginPassword">Contraseña</label><input id="loginPassword" type="password" autocomplete="current-password" required value="EDP2026"></div>
       <div class="login-error" id="loginError" role="alert"></div>
       <button class="btn-primary" type="submit">Ingresar al panel</button>
-      <div class="demo-box"><b>Acceso general:</b> admin@edp.uy / EDP2026<br><b>Acceso de club:</b> victoria@edp.uy / Victoria2026<br><span>En producción las contraseñas nunca estarán dentro del HTML.</span></div>
+      <div class="demo-box"><b>Administración:</b> admin@edp.uy / EDP2026<br><b>SND:</b> snd@edp.uy / SND2026<br><b>ONFI:</b> onfi@edp.uy / ONFI2026<br><b>Acceso de club:</b> victoria@edp.uy / Victoria2026<br><span>En producción las contraseñas nunca estarán dentro del HTML.</span></div>
     </form>
   </div>
 </section>
@@ -445,7 +445,7 @@
       <a class="menu-item" data-view="incidentes"><span class="ic">🪧</span>Reclamos de cartelería</a>
       <a class="menu-item" data-view="indicadores"><span class="ic">📊</span>Indicadores</a>
       <a class="menu-item" data-view="mapa"><span class="ic">📍</span>Mapa nacional</a>
-      <a class="menu-item" data-view="usuarios"><span class="ic">👥</span>Usuarios</a>
+      <a class="menu-item" data-view="usuarios"><span class="ic">👥</span>Usuarios/as</a>
       <div class="menu-sep"></div>
       <a class="menu-item" data-view="configuracion"><span class="ic">⚙️</span>Configuración</a>
       <a class="menu-item" data-view="inicio" id="logoutBtn"><span class="ic">⏻</span>Cerrar sesión</a>
@@ -459,7 +459,7 @@
   <div class="main">
     <header class="topbar">
       <div>
-        <h1 id="pageTitle">Bienvenido, Club Atlético Victoria</h1>
+        <h1 id="pageTitle">¡Te damos la bienvenida, Club Atlético Victoria!</h1>
         <p id="pageSubtitle">Panel de gestión</p>
       </div>
       <div class="top-actions">
@@ -511,7 +511,7 @@
           <div class="kpi-card" style="cursor:pointer;" onclick="goTo('documentos')"><span>📄 Documentos</span><b id="kpiDocuments">0</b><small id="kpiDocumentsDetail">0 vigentes</small></div>
           <div class="kpi-card" style="cursor:pointer;" onclick="goTo('capacitaciones')"><span>🎓 Capacitaciones</span><b id="kpiTrainings">0</b><small id="kpiTrainingsDetail">0 completadas</small></div>
           <div class="kpi-card" style="cursor:pointer;" onclick="goTo('incidentes')"><span>🪧 Reclamos</span><b id="kpiIncidents">0</b><small id="kpiIncidentsDetail">0 abiertos</small></div>
-          <div class="kpi-card" style="cursor:pointer;" onclick="goTo('usuarios')"><span>👥 Usuarios</span><b id="kpiUsers">0</b><small id="kpiUsersDetail">0 activos</small></div>
+          <div class="kpi-card" style="cursor:pointer;" onclick="goTo('usuarios')"><span>👥 Usuarios/as</span><b id="kpiUsers">0</b><small id="kpiUsersDetail">0 activos</small></div>
         </div>
         <div class="grid4 hidden" id="dashboardCustomIndicators"></div>
         <div class="grid3 home-primary">
@@ -586,11 +586,11 @@
             <div class="indicator-row"><span class="ic mine"></span><span>Mi club o liga</span><b>95%</b></div>
             <div class="indicator-row"><span class="ic nat"></span><span>Promedio nacional</span><b>82%</b></div>
             <p class="card-sub" style="font-weight:700;color:var(--navy-900);margin-bottom:4px;">Comparativa</p>
-            <div class="comp-row"><div class="comp-top"><span>Designación de referente de cumplimiento</span><span>0%</span></div><div class="comp-track"><div class="comp-fill" style="width:0%"></div></div></div>
-            <div class="comp-row"><div class="comp-top"><span>Categoría y vigencia del carné</span><span>0%</span></div><div class="comp-track"><div class="comp-fill" style="width:0%"></div></div></div>
+            <div class="comp-row"><div class="comp-top"><span>Referente EDP</span><span>0%</span></div><div class="comp-track"><div class="comp-fill" style="width:0%"></div></div></div>
+            <div class="comp-row"><div class="comp-top"><span>Categoría y vigencia del carné OT</span><span>0%</span></div><div class="comp-track"><div class="comp-fill" style="width:0%"></div></div></div>
             <div class="comp-row"><div class="comp-top"><span>Protección</span><span>0%</span></div><div class="comp-track"><div class="comp-fill" style="width:0%"></div></div></div>
             <div class="comp-row"><div class="comp-top"><span>Género e inclusión de la diversidad</span><span>0%</span></div><div class="comp-track"><div class="comp-fill" style="width:0%"></div></div></div>
-            <div class="comp-row"><div class="comp-top"><span>Infraestructura</span><span>0%</span></div><div class="comp-track"><div class="comp-fill" style="width:0%"></div></div></div>
+            <div class="comp-row"><div class="comp-top"><span>Instalaciones</span><span>0%</span></div><div class="comp-track"><div class="comp-fill" style="width:0%"></div></div></div>
           </div>
 
           <!-- Mapa nacional -->
@@ -723,8 +723,8 @@
       <!-- ===================== VISTA: USUARIOS ===================== -->
       <section class="view" id="view-usuarios">
         <div class="card">
-          <div class="card-head"><h3>Usuarios del club o liga</h3><button class="btn-primary btn-inline" id="newUserBtn">+ Agregar usuario</button></div>
-          <div class="placeholder-note">Los usuarios activos pueden iniciar sesión en esta demostración con el correo y la contraseña definidos aquí.</div>
+          <div class="card-head"><h3>Usuarios/as del club o liga</h3><button class="btn-primary btn-inline" id="newUserBtn">+ Agregar usuario</button></div>
+          <div class="placeholder-note">Las personas usuarias activas pueden iniciar sesión en esta demostración con el correo y la contraseña definidos aquí.</div>
           <table class="data-table">
             <thead><tr><th>Nombre</th><th>Rol</th><th>Email</th><th>Último acceso</th><th>Estado</th><th>Acciones</th></tr></thead>
             <tbody id="usersTableBody"></tbody>
@@ -820,8 +820,7 @@
         <div class="field"><label for="staffFormationName">Nombre *</label><input id="staffFormationName" required maxlength="140"></div>
         <div class="field"><label for="staffFormationCategory">Categoría a cargo *</label><input id="staffFormationCategory" required maxlength="80"></div>
         <div class="field"><label for="staffFormationClub">Club al que pertenece</label><input id="staffFormationClub" readonly></div>
-                                <div class="field"><label for="staffFormationOnfi">Certificación ONFI</label><select id="staffFormationOnfi"><option value="yes">Sí</option><option value="no">No</option></select></div>
-        <div class="field"><label for="staffFormationLicense">Licencia C</label><select id="staffFormationLicense"><option value="yes">Sí</option><option value="no">No</option></select></div>
+                                <div class="field"><label for="staffFormationOnfi">Licencia ONFI</label><select id="staffFormationOnfi"><option value="yes">Sí</option><option value="no">No</option></select></div>
         <div class="field"><label for="staffFormationExpiry">Fecha de vencimiento</label><input id="staffFormationExpiry" type="date"></div>
       </div>
       <div class="form-actions"><button class="btn-primary btn-inline" type="submit">Guardar ficha</button><button class="btn-secondary" type="button" data-close-modal="staffFormationModal">Cancelar</button></div>
@@ -897,7 +896,7 @@
       <div class="form-grid">
         <div class="field"><label for="managedUserName">Nombre completo *</label><input id="managedUserName" required maxlength="150"></div>
         <div class="field"><label for="managedUserEmail">Correo de acceso *</label><input id="managedUserEmail" type="email" required maxlength="150"></div>
-        <div class="field"><label for="managedUserRole">Rol *</label><select id="managedUserRole"><option>Administrador de club</option><option>Referente de cumplimiento</option><option>Consulta (solo lectura)</option></select></div>
+        <div class="field"><label for="managedUserRole">Rol *</label><select id="managedUserRole"><option>Persona administradora del club</option><option>Referente EDP</option><option>Administrador/a regional</option><option>Visualizador/a</option></select></div>
         <div class="field"><label for="managedUserStatus">Estado</label><select id="managedUserStatus"><option value="true">Activo</option><option value="false">Inactivo</option></select></div>
         <div class="field"><label for="managedUserPassword">Contraseña <span id="managedUserPasswordHint">*</span></label><input id="managedUserPassword" type="password" minlength="6" autocomplete="new-password"></div>
       </div>
@@ -934,7 +933,7 @@
     <form id="requirementForm">
       <input type="hidden" id="requirementId">
       <div class="form-grid">
-        <div class="field"><label for="requirementCategory">Categoría / sección *</label><input id="requirementCategory" required list="requirementCategories" maxlength="100"><datalist id="requirementCategories"><option value="Designación de referente de cumplimiento"><option value="Categoría y vigencia del carné"><option value="Protección"><option value="Infraestructura"><option value="Género e inclusión de la diversidad"></datalist></div>
+        <div class="field"><label for="requirementCategory">Categoría / sección *</label><input id="requirementCategory" required list="requirementCategories" maxlength="100"><datalist id="requirementCategories"><option value="Referente EDP"><option value="Categoría y vigencia del carné OT"><option value="Protección"><option value="Instalaciones"><option value="Género e inclusión de la diversidad"></datalist></div>
         <div class="field"><label for="requirementName">Nombre del requisito *</label><input id="requirementName" required maxlength="220"></div>
         <div class="field"><label for="requirementStatus">Estado del club o liga seleccionado</label><select id="requirementStatus"><option value="ok">Cumplido</option><option value="warn">En proceso</option><option value="bad">Pendiente</option></select></div>
         <div class="field"><label for="requirementWeight">Peso en el cumplimiento</label><input id="requirementWeight" type="number" min="0.1" max="100" step="0.1" value="1" required></div>
@@ -976,31 +975,38 @@ const SESSION_KEY = 'edp_demo_session_v2';
 const AUTH_SESSION_HOURS = 8;
 const AUTH_REPOSITORY_MODE = 'local';
 const ROLE_PERMISSIONS = {
-  'Administrador SND':['read','write','manage_users','manage_clubs','manage_policy','settings'],
-  'Administrador de club':['read','write'],
-  'Referente de cumplimiento':['read','write'],
+  'Administrador/a':['read','write','manage_users','manage_clubs','manage_policy','manage_trainings','manage_incidents','settings'],
+  'SND':['read','manage_trainings','manage_incidents'],
+  'Administrador/a regional':['read','write','manage_incidents'],
+  'ONFI':['read'],
+  'Persona administradora del club':['read','write','manage_incidents'],
+  'Referente EDP':['read','write','manage_incidents'],
+  'Visualizador/a':['read'],
+  // Compatibilidad con usuarios guardados en versiones anteriores.
+  'Administrador SND':['read','write','manage_users','manage_clubs','manage_policy','manage_trainings','manage_incidents','settings'],
   'Consulta (solo lectura)':['read']
 };
+const CERTIFICATE_ROLES=['Orientador técnico','Ayudante técnico','Delegado','Entrenador de goleros','Coordinador','Prof. de educación física'];
 const ALL_CLUBS = '__all__';
 let dashboardRequirementFilter = 'all';
 let followupEditing = false;
 const DEFAULT_MAP_URL = 'https://www.google.com/maps/d/u/0/embed?mid=1_pVa4pyuFELM6W9Vo5vk304IS-AWJsw&ehbc=2E312F';
 const departments = ['Artigas','Canelones','Cerro Largo','Colonia','Durazno','Flores','Florida','Lavalleja','Maldonado','Montevideo','Paysandú','Río Negro','Rivera','Rocha','Salto','San José','Soriano','Tacuarembó','Treinta y Tres'];
 const requirementTemplate = [
-  {id:'req1',cat:'Designación de referente de cumplimiento',nombre:'Referente designado',evidence:[
-    {key:'designation',label:'Referente designado',type:'status',value:''},
-    {key:'personName',label:'Nombre de la persona designada como referente de cumplimiento',type:'text',value:''},
+  {id:'req1',cat:'Referente EDP',nombre:'Referente EDP',evidence:[
+    {key:'designation',label:'Referente EDP',type:'status',value:''},
+    {key:'personName',label:'Nombre de la persona designada como Referente EDP',type:'text',value:''},
     {key:'designationDate',label:'Fecha de la designación',type:'date',value:''},
     {key:'clubRelationship',label:'Vínculo con el club o liga',type:'text',value:''}
   ]},
-  {id:'req2',cat:'Designación de referente de cumplimiento',nombre:'Reglamento interno cargado'},
-  {id:'req3',cat:'Categoría y vigencia del carné',nombre:'Referentes capacitados'},
+  {id:'req2',cat:'Referente EDP',nombre:'Reglamento interno cargado'},
+  {id:'req3',cat:'Categoría y vigencia del carné OT',nombre:'Referentes capacitados'},
   {id:'req4',cat:'Protección',nombre:'Certificados obligatorios vigentes',description:'Incluye certificado de buena conducta, certificado de antecedentes judiciales y certificado de no inscripción en el Registro de violadores y abusadores sexuales (Ley 19.889).'},
-  {id:'req5',cat:'Designación de referente de cumplimiento',nombre:'Protocolo de actuación'},
-  {id:'req6',cat:'Designación de referente de cumplimiento',nombre:'Acta de Comisión Directiva'},
+  {id:'req5',cat:'Referente EDP',nombre:'Protocolo de actuación'},
+  {id:'req6',cat:'Referente EDP',nombre:'Acta de Comisión Directiva'},
   {id:'req7',cat:'Protección',nombre:'Talleres (no obligatorio)',description:'Talleres vinculados a prácticas cuidadas. Meta orientativa: 1 taller anual (ONFI).'},
-  {id:'req8',cat:'Infraestructura',nombre:'Cerco de contención en cancha'},
-  {id:'req9',cat:'Infraestructura',nombre:'Vestuarios separados por género'},
+  {id:'req8',cat:'Instalaciones',nombre:'Cerco de contención en cancha'},
+  {id:'req9',cat:'Instalaciones',nombre:'Vestuarios separados por género'},
   {id:'req10',cat:'Género e inclusión de la diversidad',nombre:'Equipo femenino Sub 13'}
 ];
 
@@ -1040,10 +1046,10 @@ function makeManualTracking(variant=0){
     workshopRecords:[],
     practices:[
       {id:'practice-1',practice:'El club ha adherido al código institucional.',status:'process'},
-      {id:'practice-2',practice:'Todos los referentes designados en la sección II han adherido al código de conducta.',status:'process'},
+      {id:'practice-2',practice:'Todas las personas referentes designadas en la sección III han adherido al código de conducta.',status:'process'},
       {id:'practice-3',practice:'Existe un procedimiento claro e informado para comunicar situaciones de violencia hacia niñas, niños o adolescentes.',status:'no'},
       {id:'practice-4',practice:'Existe un protocolo ante lesiones o accidentes claro e informado.',status:'process'},
-      {id:'practice-5',practice:'El club ha instalado como práctica que los adultos no quedan a solas con un niño sin supervisión visible.',status:'yes'},
+      {id:'practice-5',practice:'El club ha instalado como práctica que las personas adultas no quedan a solas con un niño sin supervisión visible.',status:'yes'},
       {id:'practice-6',practice:'El club ha instalado como práctica que niños y adultos utilizan vestuarios por separado.',status:'yes'}
     ],
     infrastructure:[
@@ -1082,10 +1088,10 @@ function makeDocuments(variant=0){
 }
 function makeTrainings(variant=0){
   const sets=[
-    [{id:'tr-1',type:'Certificación ONFI',date:'2026-03-14',status:'completada',provider:'ONFI'},{id:'tr-2',type:'Licencia C',date:'2026-04-02',status:'completada',provider:'ONFI'}],
+    [{id:'tr-1',type:'Licencia ONFI',date:'2026-03-14',status:'completada',provider:'ONFI'}],
     [{id:'tr-3',type:'Prácticas cuidadas',date:'2026-08-15',status:'programada',provider:'ONFI'}],
     [],
-    [{id:'tr-4',type:'Certificación ONFI',date:'2026-09-10',status:'pendiente',provider:'ONFI'}]
+    [{id:'tr-4',type:'Licencia ONFI',date:'2026-09-10',status:'pendiente',provider:'ONFI'}]
   ];
   return structuredClone(sets[variant]||[]);
 }
@@ -1116,10 +1122,13 @@ function defaultData(){
     sndTrainings:[],
     globalIndicators:[{id:'indicator-global-1',name:'Clubes incorporados',value:4,unit:'clubes',target:10,status:'warn',date:'2026-07-19',notes:'Cantidad total de clubes cargados en la prueba de concepto.'}],
     users:[
-      {id:'u-admin',name:'Administración EDP',email:'admin@edp.uy',password:'EDP2026',role:'Administrador SND',scope:'national',active:true,lastAccess:''},
-      {id:'u-victoria',name:'Club Atlético Victoria',email:'victoria@edp.uy',password:'Victoria2026',role:'Administrador de club',scope:'club',clubId:'club-victoria',active:true,lastAccess:''},
-      {id:'u-victoria-ref',name:'Martín Sosa',email:'msosa@edp.uy',password:'Martin2026',role:'Referente de cumplimiento',scope:'club',clubId:'club-victoria',active:true,lastAccess:'2026-07-18T18:40:00.000Z'},
-      {id:'u-boca',name:'Club Boca Juniors',email:'boca@edp.uy',password:'Boca2026',role:'Administrador de club',scope:'club',clubId:'club-boca',active:true,lastAccess:''}
+      {id:'u-admin',name:'Administración EDP',email:'admin@edp.uy',password:'EDP2026',role:'Administrador/a',scope:'national',active:true,lastAccess:''},
+      {id:'u-snd',name:'Equipo SND',email:'snd@edp.uy',password:'SND2026',role:'SND',scope:'national',active:true,lastAccess:''},
+      {id:'u-onfi',name:'Equipo ONFI',email:'onfi@edp.uy',password:'ONFI2026',role:'ONFI',scope:'national',active:true,lastAccess:''},
+      {id:'u-regional',name:'Administración regional',email:'regional@edp.uy',password:'Regional2026',role:'Administrador/a regional',scope:'club',clubId:'club-victoria',active:true,lastAccess:''},
+      {id:'u-victoria',name:'Club Atlético Victoria',email:'victoria@edp.uy',password:'Victoria2026',role:'Persona administradora del club',scope:'club',clubId:'club-victoria',active:true,lastAccess:''},
+      {id:'u-victoria-ref',name:'Martín Sosa',email:'msosa@edp.uy',password:'Martin2026',role:'Referente EDP',scope:'club',clubId:'club-victoria',active:true,lastAccess:'2026-07-18T18:40:00.000Z'},
+      {id:'u-boca',name:'Club Boca Juniors',email:'boca@edp.uy',password:'Boca2026',role:'Persona administradora del club',scope:'club',clubId:'club-boca',active:true,lastAccess:''}
     ],
     clubs:[
       {id:'club-victoria',name:'Club Atlético Victoria',department:'Montevideo',city:'Montevideo',league:'Liga Palermo',email:'contacto@victoria.uy',phone:'2900 0001',color:'#0B8E9E',requirements:makeRequirements('varied'),manualTracking:makeManualTracking(0),documents:makeDocuments(0),trainings:makeTrainings(0),calendar:makeCalendar(0),incidents:makeIncidents(0),customIndicators:[]},
@@ -1132,7 +1141,8 @@ function defaultData(){
 }
 
 const MANAGED_PRACTICE_TEXTS={
-  'practice-5':'El club ha instalado como práctica que los adultos no quedan a solas con un niño sin supervisión visible.',
+  'practice-2':'Todas las personas referentes designadas en la sección III han adherido al código de conducta.',
+  'practice-5':'El club ha instalado como práctica que las personas adultas no quedan a solas con un niño sin supervisión visible.',
   'practice-6':'El club ha instalado como práctica que niños y adultos utilizan vestuarios por separado.'
 };
 function normalizeManualTracking(tracking){
@@ -1150,8 +1160,14 @@ function normalizeManualTracking(tracking){
   tracking.categories.forEach(row=>{if(row.endYear==null)row.endYear=String(row.endDate||'').slice(0,4);});
   tracking.certificates??=[];
   const optionalRoles=new Set(['Ayudante técnico','Delegado']);
-  tracking.certificates.forEach(row=>{if(row.availability==null)row.availability=optionalRoles.has(row.role)&&!row.name?'none':'present';});
-  ['Entrenador de goleros','Coordinador','Prof. de educación física'].forEach(role=>{if(!tracking.certificates.some(row=>row.role===role))tracking.certificates.push({id:uid('manual'),role,availability:'present',name:'',goodConduct:'process',judicial:'process',registry:'process'});});
+  tracking.certificates.forEach(row=>{
+    if(row.availability==null)row.availability=optionalRoles.has(row.role)&&!row.name?'none':'present';
+    row.document??='';
+    row.roleType??=CERTIFICATE_ROLES.includes(row.role)?row.role:'Otro';
+    row.roleOther??=row.roleType==='Otro'&&row.role!=='Otro'?row.role:'';
+    row.role=row.roleType==='Otro'?(row.roleOther||'Otro'):row.roleType;
+  });
+  ['Entrenador de goleros','Coordinador','Prof. de educación física'].forEach(role=>{if(!tracking.certificates.some(row=>row.role===role))tracking.certificates.push({id:uid('manual'),role,roleType:role,roleOther:'',availability:'present',name:'',document:'',goodConduct:'process',judicial:'process',registry:'process'});});
   tracking.infrastructure??=[];
   const infrastructureNames={'infra-3':'Vestuarios locatario','infra-4':'Vestuarios visitante'};
   tracking.infrastructure.forEach(row=>{if(infrastructureNames[row.id])row.item=infrastructureNames[row.id];if(row.initial!=='yes'&&row.initial!=='no')row.initial='no';if(row.after12!=='yes'&&row.after12!=='no')row.after12='no';});
@@ -1161,12 +1177,12 @@ function normalizeManualTracking(tracking){
 }
 function normalizeRequirementLabels(requirement){
   if(!requirement)return;
-  const categoryNames={'Seguimiento de las pautas del manual':'Designación de referente de cumplimiento','Formación':'Categoría y vigencia del carné','Género e inclusión':'Género e inclusión de la diversidad'};
+  const categoryNames={'Seguimiento de las pautas del manual':'Referente EDP','Designación de referente de cumplimiento':'Referente EDP','Formación':'Categoría y vigencia del carné OT','Categoría y vigencia del carné':'Categoría y vigencia del carné OT','Infraestructura':'Instalaciones','Género e inclusión':'Género e inclusión de la diversidad'};
   requirement.cat=categoryNames[requirement.cat]||requirement.cat;
   requirement.description??='';requirement.mandatory??=true;requirement.weight??=1;
-  if(requirement.id==='req1')requirement.nombre='Referente designado';
+  if(requirement.id==='req1')requirement.nombre='Referente EDP';
   requirement.evidence??=structuredClone(requirement.id==='req1'?(requirementTemplate.find(item=>item.id==='req1')?.evidence||defaultRequirementEvidence(requirement.nombre)):defaultRequirementEvidence(requirement.nombre));
-  if(requirement.id==='req1'){const designation=requirement.evidence.find(item=>item.key==='designation');if(designation)designation.label='Referente designado';}
+  if(requirement.id==='req1'){const designation=requirement.evidence.find(item=>item.key==='designation');if(designation)designation.label='Referente EDP';}
 }
 
 let db = loadData();
@@ -1180,8 +1196,10 @@ function loadData(){
       saved.notifications??=[];
       saved.sndTrainings??=[];
       saved.mapSourceUrl??=DEFAULT_MAP_URL;
-      saved.clubs.forEach((club,index)=>{club.documents??=[];club.trainings??=[];club.calendar??=[];club.incidents??=[];club.customIndicators??=[];club.manualTracking??=makeManualTracking(index);normalizeManualTracking(club.manualTracking);club.incidents.forEach(item=>{item.signTypes??=[];});club.requirements?.forEach(normalizeRequirementLabels);});
-      saved.users.forEach(user=>{user.active??=true;user.lastAccess??='';});
+      saved.clubs.forEach((club,index)=>{club.documents??=[];club.trainings??=[];club.trainings=club.trainings.filter(item=>item.type!=='Licencia C');club.calendar??=[];club.incidents??=[];club.customIndicators??=[];club.manualTracking??=makeManualTracking(index);normalizeManualTracking(club.manualTracking);club.incidents.forEach(item=>{item.signTypes??=[];});club.requirements?.forEach(normalizeRequirementLabels);});
+      saved.users.forEach(user=>{user.active??=true;user.lastAccess??='';const legacyRoles={'Administrador SND':'Administrador/a','Administrador de club':'Persona administradora del club','Referente de cumplimiento':'Referente EDP','Consulta (solo lectura)':'Visualizador/a'};user.role=legacyRoles[user.role]||user.role;});
+      const systemUsers=[{id:'u-snd',name:'Equipo SND',email:'snd@edp.uy',password:'SND2026',role:'SND',scope:'national'},{id:'u-onfi',name:'Equipo ONFI',email:'onfi@edp.uy',password:'ONFI2026',role:'ONFI',scope:'national'}];
+      systemUsers.forEach(user=>{if(!saved.users.some(item=>item.email===user.email))saved.users.push({...user,active:true,lastAccess:''});});
       localStorage.setItem(STORAGE_KEY,JSON.stringify(saved));
       return saved;
     }
@@ -1247,13 +1265,20 @@ const AuthService={
   }
 };
 function can(permission){return AuthService.can(permission);}
-function isSndAdmin(){return currentSession?.scope==='national'&&currentSession?.role==='Administrador SND'&&can('write');}
+function isSndAdmin(){return currentSession?.scope==='national'&&can('manage_trainings');}
+function canManageIncidents(){return can('write')||can('manage_incidents');}
+function setFormViewMode(formId,viewOnly){
+  const form=document.getElementById(formId);if(!form)return;
+  form.querySelectorAll('input,select,textarea').forEach(control=>control.disabled=viewOnly);
+  form.querySelectorAll('button[type="submit"],.btn-danger').forEach(button=>button.classList.toggle('hidden',viewOnly));
+}
 function applyRolePermissions(){
   document.getElementById('app').classList.toggle('read-only',!can('write'));
   document.querySelector('[data-view="usuarios"]')?.classList.toggle('hidden',!can('manage_users'));
-  document.querySelector('[data-view="capacitaciones"]')?.classList.toggle('hidden',!isSndAdmin());
+  document.querySelector('[data-view="capacitaciones"]')?.classList.toggle('hidden',currentSession?.scope!=='national');
   document.querySelector('[data-view="configuracion"]')?.classList.toggle('hidden',!can('settings'));
-  document.querySelectorAll('#newDocumentBtn,#newCalendarBtn,#newIncidentBtn,#newIndicatorBtn,#newRequirementBtn').forEach(button=>button.toggleAttribute('disabled',!can('write')));
+  document.querySelectorAll('#newDocumentBtn,#newCalendarBtn,#newIndicatorBtn,#newRequirementBtn').forEach(button=>button.toggleAttribute('disabled',!can('write')));
+  document.getElementById('newIncidentBtn')?.toggleAttribute('disabled',!canManageIncidents());
   document.getElementById('newTrainingBtn')?.toggleAttribute('disabled',!isSndAdmin());
   document.getElementById('newUserBtn')?.toggleAttribute('disabled',!can('manage_users'));
 }
@@ -1340,7 +1365,7 @@ function showApp(){
 
 /* ---------- Navegación ---------- */
 const titles={
-  inicio:['Inicio','Panel de gestión'],requisitos:['Estándares de cumplimiento','Seguimiento de los estándares del Manual EDP'],capacitaciones:['Capacitación','Capacitaciones dictadas por la Secretaría Nacional del Deporte'],documentos:['Documentos','Archivo de certificados y documentación del club'],calendario:['Calendario','Actividades y vencimientos'],incidentes:['Reclamos de cartelería','Registro y seguimiento de reclamos de cartelería'],indicadores:['Indicadores','Comparativa de cumplimiento'],mapa:['Mapa nacional','Cumplimiento por club y departamento'],usuarios:['Usuarios','Gestión de accesos del club'],configuracion:['Configuración','Clubes, datos y respaldos de la demostración']
+  inicio:['Inicio','Panel de gestión'],requisitos:['Estándares de cumplimiento','Seguimiento de los estándares del Manual EDP'],capacitaciones:['Capacitación','Capacitaciones dictadas por la Secretaría Nacional del Deporte'],documentos:['Documentos','Archivo de certificados y documentación del club'],calendario:['Calendario','Actividades y vencimientos'],incidentes:['Reclamos de cartelería','Registro y seguimiento de reclamos de cartelería'],indicadores:['Indicadores','Comparativa de cumplimiento'],mapa:['Mapa nacional','Cumplimiento por club y departamento'],usuarios:['Usuarios/as','Gestión de accesos del club'],configuracion:['Configuración','Clubes, datos y respaldos de la demostración']
 };
 function goTo(view){
   if(view==='usuarios'&&!can('manage_users'))view='inicio';
@@ -1352,7 +1377,7 @@ function goTo(view){
   document.querySelector(`.menu-item[data-view="${view}"]`)?.classList.add('active');
   const [title,subtitle]=titles[view]||titles.inicio;
   const club=selectedClub();
-  document.getElementById('pageTitle').textContent=view==='inicio'?(club?`Bienvenido, ${club.name}`:'Resumen nacional — Todos los clubes'):title;
+  document.getElementById('pageTitle').textContent=view==='inicio'?(club?`¡Te damos la bienvenida, ${club.name}!`:'Resumen nacional — Todos los clubes'):title;
   document.getElementById('pageSubtitle').textContent=subtitle;
   document.querySelector('.sidebar').classList.remove('open');
   window.scrollTo(0,0);
@@ -1415,19 +1440,19 @@ function dashboardRequirementsForClub(club){
   const m=club.manualTracking??=makeManualTracking(),items=[];
   const add=(section,name,state,detail)=>items.push({section,name,state,detail,clubId:club.id,clubName:club.name});
   const yesState=value=>value==='yes'?'ok':value==='process'||value==='pending'?'warn':'bad';
-  const sectionFollowup='I. Designación de referente de cumplimiento',sectionTraining='II. Categoría y vigencia del carné',sectionProtection='III. Protección y prácticas cuidadas',sectionInclusion='IV. Género e inclusión de la diversidad',sectionInfrastructure='V. Infraestructura y mantenimiento';
+  const sectionFollowup='I. Referente EDP',sectionTraining='II. Categoría y vigencia del carné OT',sectionProtection='III. Protección y prácticas cuidadas',sectionInclusion='IV. Género e inclusión de la diversidad',sectionInfrastructure='V. Instalaciones y mantenimiento';
 
-  add(sectionFollowup,'Referente designado',yesState(m.followup.designated),m.followup.person||statusMeta(yesState(m.followup.designated))[0]);
+  add(sectionFollowup,'Referente EDP',yesState(m.followup.designated),m.followup.person||statusMeta(yesState(m.followup.designated))[0]);
 
   if(!m.trainingStaff.length)add(sectionTraining,'Registrar vigencia del carné','bad','No hay personas registradas');
   m.trainingStaff.forEach(row=>{const complete=!!row.name&&!!row.category&&!!row.expiry,started=!!row.name||!!row.category||!!row.expiry;add(sectionTraining,row.name?`Vigencia del carné de ${row.name}`:'Completar persona responsable',complete?'ok':started?'warn':'bad',row.category||'Sin categoría');});
 
   if(!m.certificates.length)add(sectionProtection,'Registrar cargos y certificados','bad','No hay cargos registrados');
-  m.certificates.filter(row=>row.availability!=='none').forEach(row=>{const complete=!!row.name&&row.goodConduct==='yes'&&row.judicial==='yes'&&row.registry==='yes',started=!!row.name||row.goodConduct==='yes'||row.judicial==='yes'||row.registry==='yes';add(sectionProtection,row.role||'Cargo sin especificar',complete?'ok':started?'warn':'bad',row.name||'Sin persona asignada');});
+  m.certificates.filter(row=>row.availability!=='none').forEach(row=>{const complete=!!row.name&&!!row.document&&row.goodConduct==='yes'&&row.judicial==='yes'&&row.registry==='yes',started=!!row.name||!!row.document||row.goodConduct==='yes'||row.judicial==='yes'||row.registry==='yes';add(sectionProtection,row.role||'Cargo sin especificar',complete?'ok':started?'warn':'bad',row.name?(row.document?`${row.name} · ${row.document}`:`${row.name} · documento pendiente`):'Sin persona asignada');});
   const sndTrainings=db.sndTrainings||[];sndTrainings.forEach(training=>{const row=m.workshopRecords.find(item=>item.trainingId===training.id),complete=String(row?.participants??'')!=='';add(sectionProtection,training.type||'Capacitación SND',complete?'ok':'bad',complete?`${row.participants} participantes`:'Participantes sin completar');});
   m.practices.forEach(row=>add(sectionProtection,row.practice,yesState(row.status),statusMeta(yesState(row.status))[0]));
 
-  m.infrastructure.forEach(row=>add(sectionInfrastructure,row.item||'Ítem de infraestructura',row.after12==='yes'?'ok':'bad',row.after12==='yes'?'Sí':'No'));
+  m.infrastructure.forEach(row=>add(sectionInfrastructure,row.item||'Ítem de instalaciones',row.after12==='yes'?'ok':'bad',row.after12==='yes'?'Sí':'No'));
   m.basicMaintenance.forEach(row=>{const typeComplete=!!row.type&&(row.type!=='Otro'||!!row.typeDetail),frequencyComplete=!!row.frequency&&(row.frequency!=='Otro'||!!row.frequencyDetail),complete=typeComplete&&frequencyComplete&&row.responsible==='yes',started=!!row.type||!!row.typeDetail||!!row.frequency||!!row.frequencyDetail;add(sectionInfrastructure,row.type==='Otro'?(row.typeDetail||'Otro mantenimiento'):(row.type||'Mantenimiento básico'),complete?'ok':started?'warn':'bad',row.frequency==='Otro'?(row.frequencyDetail||'Otra frecuencia'):(row.frequency||'Sin frecuencia'));});
   m.preventiveMaintenance.slice(-12).forEach(row=>{const complete=!!row.type&&!!row.sector&&!!row.month&&row.responsible==='yes'&&!!row.responsibleName,started=!!row.type||!!row.sector||!!row.month||row.responsible==='yes';add(sectionInfrastructure,row.type||'Mantenimiento preventivo',complete?'ok':started?'warn':'bad',[row.sector,row.month,row.responsibleName].filter(Boolean).join(' · ')||'Sin detalle');});
 
@@ -1471,7 +1496,7 @@ function renderDashboard(club){
 
   const activitiesCard=cards[3],activityHead=activitiesCard.querySelector('.card-head');activitiesCard.querySelectorAll('.date-item,.card-sub').forEach(x=>x.remove());const activities=calendar.filter(item=>item.status!=='completada'&&item.status!=='cancelada').sort((a,b)=>a.date.localeCompare(b.date)).slice(0,3);activityHead.insertAdjacentHTML('afterend',activities.length?activities.map(item=>{const date=new Date(item.date+'T12:00:00'),day=String(date.getDate()).padStart(2,'0'),month=date.toLocaleDateString('es-UY',{month:'short'}).replace('.',''),[label,css]=calendarStatus(item.status);return `<div class="date-item" onclick="goTo('calendario')"><div class="date-box"><b>${day}</b><span>${escapeHtml(month)}</span></div><div class="li-text"><b>${escapeHtml(item.title)}</b><span>${global?escapeHtml(item._clubName)+' · ':''}${escapeHtml(item.type)}</span></div><div class="pill ${css}">${label}</div></div>`;}).join(''):'<p class="card-sub">No hay actividades próximas.</p>');
 
-  const nationalPct=Math.round(db.clubs.reduce((sum,c)=>sum+compliance(c),0)/(db.clubs.length||1)),indicatorLabels=cards[4].querySelectorAll('.indicator-row span:nth-child(2)'),indicatorRows=cards[4].querySelectorAll('.indicator-row b');if(global){indicatorLabels[0].textContent='Todos los clubes y ligas';indicatorLabels[1].textContent='Promedio nacional';indicatorRows[0].textContent=nationalPct+'%';indicatorRows[1].textContent=nationalPct+'%';}else{indicatorLabels[0].textContent='Mi club o liga';indicatorLabels[1].textContent='Promedio nacional';indicatorRows[0].textContent=pct+'%';indicatorRows[1].textContent=nationalPct+'%';}const homeCategoryDefinitions=[['Designación de referente de cumplimiento','I. Designación de referente de cumplimiento'],['Categoría y vigencia del carné','II. Categoría y vigencia del carné'],['Protección','III. Protección y prácticas cuidadas'],['Género e inclusión de la diversidad','IV. Género e inclusión de la diversidad'],['Infraestructura','V. Infraestructura y mantenimiento']],homeCategoryValues=homeCategoryDefinitions.map(([label,section])=>{const items=dashboardRequirements.filter(item=>item.section===section),completed=items.filter(item=>item.state==='ok').length;return [label,items.length?Math.round(completed/items.length*100):0];}),compRows=cards[4].querySelectorAll('.comp-row');homeCategoryValues.forEach(([label,value],index)=>{const row=compRows[index];if(!row)return;row.querySelector('.comp-top span:first-child').textContent=label;row.querySelector('.comp-top span:last-child').textContent=value+'%';row.querySelector('.comp-fill').style.width=value+'%';});
+  const nationalPct=Math.round(db.clubs.reduce((sum,c)=>sum+compliance(c),0)/(db.clubs.length||1)),indicatorLabels=cards[4].querySelectorAll('.indicator-row span:nth-child(2)'),indicatorRows=cards[4].querySelectorAll('.indicator-row b');if(global){indicatorLabels[0].textContent='Todos los clubes y ligas';indicatorLabels[1].textContent='Promedio nacional';indicatorRows[0].textContent=nationalPct+'%';indicatorRows[1].textContent=nationalPct+'%';}else{indicatorLabels[0].textContent='Mi club o liga';indicatorLabels[1].textContent='Promedio nacional';indicatorRows[0].textContent=pct+'%';indicatorRows[1].textContent=nationalPct+'%';}const homeCategoryDefinitions=[['Referente EDP','I. Referente EDP'],['Categoría y vigencia del carné OT','II. Categoría y vigencia del carné OT'],['Protección','III. Protección y prácticas cuidadas'],['Género e inclusión de la diversidad','IV. Género e inclusión de la diversidad'],['Instalaciones','V. Instalaciones y mantenimiento']],homeCategoryValues=homeCategoryDefinitions.map(([label,section])=>{const items=dashboardRequirements.filter(item=>item.section===section),completed=items.filter(item=>item.state==='ok').length;return [label,items.length?Math.round(completed/items.length*100):0];}),compRows=cards[4].querySelectorAll('.comp-row');homeCategoryValues.forEach(([label,value],index)=>{const row=compRows[index];if(!row)return;row.querySelector('.comp-top span:first-child').textContent=label;row.querySelector('.comp-top span:last-child').textContent=value+'%';row.querySelector('.comp-fill').style.width=value+'%';});
 
   const mapCard=cards[5],mapHead=mapCard.querySelector('.card-head');mapCard.querySelector('.national-summary')?.remove();const allDocs=db.clubs.reduce((sum,c)=>sum+(c.documents||[]).length,0),allIncidents=db.clubs.reduce((sum,c)=>sum+(c.incidents||[]).length,0);mapHead.insertAdjacentHTML('afterend',`<p class="card-sub national-summary">${db.clubs.length} clubes · ${allDocs} documentos · ${allIncidents} incidentes registrados</p>`);
 
@@ -1506,7 +1531,7 @@ function renderRequirements(club){
   }
   const m=club.manualTracking??=makeManualTracking();
   normalizeManualTracking(m);
-  const yesNo=[['yes','Sí'],['no','No']],yesPending=[['yes','Sí'],['process','En trámite']],status3=[['yes','Sí'],['no','No'],['process','En proceso']],categoryTypeOptions=[['','Seleccionar…'],['Femenino','Femenino'],['Mixto','Mixto']],availabilityOptions=[['present','Tenemos'],['none','No tenemos']],inclusionStatus=[['achieved','Logrado'],['process','En proceso'],['not-planned','No proyectado aún']];
+  const yesNo=[['yes','Sí'],['no','No']],yesPending=[['yes','Sí'],['process','En trámite']],status3=[['yes','Sí'],['no','No'],['process','En proceso']],categoryTypeOptions=[['','Seleccionar…'],['Femenino','Femenino'],['Mixto','Mixto']],availabilityOptions=[['present','Tenemos'],['none','No tenemos']],certificateRoleOptions=[...CERTIFICATE_ROLES.map(role=>[role,role]),['Otro','Otro']],inclusionStatus=[['achieved','Logrado'],['process','En proceso'],['not-planned','No proyectado aún']];
   const girlsCategoryOptions=[['Sub 13','Sub 13'],['Sub 11','Sub 11'],['Otras','Otras']],maintenanceTypes=[['Limpieza de baños','Limpieza de baños'],['Limpieza de vestuarios','Limpieza de vestuarios'],['Limpieza de salón multiuso','Limpieza de salón multiuso'],['Limpieza de cancha y gradas','Limpieza de cancha y gradas'],['Otro','Otro']],frequencyOptions=[['Diaria','Diaria'],['Semanal','Semanal'],['Otro','Otro']],sectorOptions=[['','Seleccionar…'],['Cancha','Cancha'],['Cerco','Cerco'],['Vestuarios','Vestuarios'],['Salón','Salón'],['Baños','Baños'],['Gradas','Gradas']],monthOptions=[['','Seleccionar…'],...['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Setiembre','Octubre','Noviembre','Diciembre'].map(month=>[month,month])];
   let manualDataNormalized=false;
   if(m.followup.email==null)m.followup.email='';if(m.followup.cedula==null)m.followup.cedula='';if(m.followup.phone==null)m.followup.phone='';
@@ -1517,9 +1542,9 @@ function renderRequirements(club){
   m.practices.forEach((row,index)=>{if(index<2&&row.status==='process'){row.status='no';manualDataNormalized=true;}});
   m.certificates.forEach(row=>['goodConduct','judicial','registry'].forEach(field=>{if(row[field]!=='yes'&&row[field]!=='process'){row[field]='process';manualDataNormalized=true;}}));
   const followupValue=(value,type,attrs)=>followupEditing?(type==='select'?manualSelect(value,status3,attrs):manualInput(value,type,attrs)):manualDisplay(value,type);
-  const trackingRows=`<tr><td>Referente designado</td><td>${followupValue(m.followup.designated,'select','data-manual-scalar="followup.designated"')}</td></tr><tr><td>Nombre de la persona designada</td><td>${followupValue(m.followup.person,'text','data-manual-scalar="followup.person" maxlength="160"')}</td></tr><tr><td>Mail</td><td>${followupValue(m.followup.email,'email','data-manual-scalar="followup.email" maxlength="160"')}</td></tr><tr><td>Cédula</td><td>${followupValue(m.followup.cedula,'text','data-manual-scalar="followup.cedula" maxlength="20" inputmode="numeric"')}</td></tr><tr><td>Celular</td><td>${followupValue(m.followup.phone,'tel','data-manual-scalar="followup.phone" maxlength="30"')}</td></tr><tr><td>Fecha de la designación</td><td>${followupValue(m.followup.date,'date','data-manual-scalar="followup.date"')}</td></tr><tr><td>Vínculo con el club o liga</td><td>${followupValue(m.followup.relationship,'text','data-manual-scalar="followup.relationship" maxlength="160"')}</td></tr>`;
-  const staffRows=m.trainingStaff.map(row=>{const attrs=`data-manual-array="trainingStaff" data-row-id="${escapeHtml(row.id)}"`;return `<tr><td>${manualInput(row.name,'text',`${attrs} data-field="name" maxlength="140"`)}</td><td><div class="category-pair">${manualInput(row.category,'text',`${attrs} data-field="category" maxlength="80" placeholder="Ej.: Sub 13"`)}${manualSelect(row.categoryType,categoryTypeOptions,`${attrs} data-field="categoryType"`)}</div></td><td>${escapeHtml(club.name)}</td><td>${manualSelect(row.onfi,yesNo,`${attrs} data-field="onfi"`)}</td><td>${manualSelect(row.licenseC,yesNo,`${attrs} data-field="licenseC"`)}</td><td>${manualInput(row.expiry,'date',`${attrs} data-field="expiry"`)}</td><td class="row-actions">${manualRowButton('trainingStaff',row.id)}</td></tr>`;}).join('');
-  const certificateRows=m.certificates.map(row=>{const attrs=`data-manual-array="certificates" data-row-id="${escapeHtml(row.id)}"`,noRole=row.availability==='none';return `<tr><td>${manualInput(row.role,'text',`${attrs} data-field="role" maxlength="100"`)}</td><td>${manualSelect(row.availability,availabilityOptions,`${attrs} data-field="availability"`)}</td><td>${manualInput(row.name,'text',`${attrs} data-field="name" maxlength="140" placeholder="Nombre"${noRole?' disabled':''}`)}</td><td>${noRole?'<span class="manual-fixed-item">No corresponde</span>':manualSelect(row.goodConduct,yesPending,`${attrs} data-field="goodConduct"`)}</td><td>${noRole?'<span class="manual-fixed-item">No corresponde</span>':manualSelect(row.judicial,yesPending,`${attrs} data-field="judicial"`)}</td><td>${noRole?'<span class="manual-fixed-item">No corresponde</span>':manualSelect(row.registry,yesPending,`${attrs} data-field="registry"`)}</td><td class="row-actions">${manualRowButton('certificates',row.id)}</td></tr>`;}).join('');
+  const trackingRows=`<tr><td>Referente EDP</td><td>${followupValue(m.followup.designated,'select','data-manual-scalar="followup.designated"')}</td></tr><tr><td>Nombre de la persona designada</td><td>${followupValue(m.followup.person,'text','data-manual-scalar="followup.person" maxlength="160"')}</td></tr><tr><td>Mail</td><td>${followupValue(m.followup.email,'email','data-manual-scalar="followup.email" maxlength="160"')}</td></tr><tr><td>Cédula</td><td>${followupValue(m.followup.cedula,'text','data-manual-scalar="followup.cedula" maxlength="20" inputmode="numeric"')}</td></tr><tr><td>Celular</td><td>${followupValue(m.followup.phone,'tel','data-manual-scalar="followup.phone" maxlength="30"')}</td></tr><tr><td>Fecha de la designación</td><td>${followupValue(m.followup.date,'date','data-manual-scalar="followup.date"')}</td></tr><tr><td>Vínculo con el club o liga</td><td>${followupValue(m.followup.relationship,'text','data-manual-scalar="followup.relationship" maxlength="160"')}</td></tr>`;
+  const staffRows=m.trainingStaff.map(row=>{const attrs=`data-manual-array="trainingStaff" data-row-id="${escapeHtml(row.id)}"`;return `<tr><td>${manualInput(row.name,'text',`${attrs} data-field="name" maxlength="140"`)}</td><td><div class="category-pair">${manualInput(row.category,'text',`${attrs} data-field="category" maxlength="80" placeholder="Ej.: Sub 13"`)}${manualSelect(row.categoryType,categoryTypeOptions,`${attrs} data-field="categoryType"`)}</div></td><td>${escapeHtml(club.name)}</td><td>${manualSelect(row.onfi,yesNo,`${attrs} data-field="onfi"`)}</td><td>${manualInput(row.expiry,'date',`${attrs} data-field="expiry"`)}</td><td class="row-actions">${manualRowButton('trainingStaff',row.id)}</td></tr>`;}).join('');
+  const certificateRows=m.certificates.map(row=>{const attrs=`data-manual-array="certificates" data-row-id="${escapeHtml(row.id)}"`,noRole=row.availability==='none',otherRole=row.roleType==='Otro';return `<tr><td><div class="availability-control">${manualSelect(row.roleType,certificateRoleOptions,`${attrs} data-field="roleType"`)}${manualInput(row.roleOther,'text',`${attrs} data-field="roleOther" maxlength="100" placeholder="Especificar otro cargo"${otherRole?'':' disabled'}`)}</div></td><td>${manualSelect(row.availability,availabilityOptions,`${attrs} data-field="availability"`)}</td><td>${manualInput(row.name,'text',`${attrs} data-field="name" maxlength="140" placeholder="Nombre"${noRole?' disabled':''}`)}</td><td>${manualInput(row.document,'text',`${attrs} data-field="document" maxlength="30" placeholder="Documento *" aria-label="Documento de la persona"${noRole?' disabled':' required'}`)}</td><td>${noRole?'<span class="manual-fixed-item">No corresponde</span>':manualSelect(row.goodConduct,yesPending,`${attrs} data-field="goodConduct"`)}</td><td>${noRole?'<span class="manual-fixed-item">No corresponde</span>':manualSelect(row.judicial,yesPending,`${attrs} data-field="judicial"`)}</td><td>${noRole?'<span class="manual-fixed-item">No corresponde</span>':manualSelect(row.registry,yesPending,`${attrs} data-field="registry"`)}</td><td class="row-actions">${manualRowButton('certificates',row.id)}</td></tr>`;}).join('');
   const categoryRows=manualArrayRows(m.categories,[{field:'category',render:(r,a)=>manualInput(r.category,'text',a+' maxlength="80"')},{field:'startYear',render:(r,a)=>manualInput(r.startYear,'number',a+' min="1900" max="2100" step="1"')},{field:'endYear',render:(r,a)=>manualInput(r.endYear,'number',a+' min="1900" max="2100" step="1"')}],'categories',false,false);
   const sndTrainings=db.sndTrainings||[];sndTrainings.forEach(training=>{if(!m.workshopRecords.some(record=>record.trainingId===training.id))m.workshopRecords.push({id:uid('manual'),trainingId:training.id,completed:'no',participants:''});});
   const workshopRows=sndTrainings.length?manualArrayRows(sndTrainings.map(training=>{const record=m.workshopRecords.find(item=>item.trainingId===training.id);return {...record,trainingName:training.type,trainingDate:training.date};}),[{field:'trainingName',render:r=>`<span class="manual-fixed-item">${escapeHtml(r.trainingName||'—')}</span>`},{field:'trainingDate',render:r=>`<span class="manual-fixed-item">${escapeHtml(formatDate(r.trainingDate))}</span>`},{field:'participants',render:(r,a)=>manualInput(r.participants,'number',a+' min="0" placeholder="Completar"')}],'workshopRecords',false,false):'';
@@ -1535,35 +1560,35 @@ function renderRequirements(club){
   const girlsRows=manualArrayRows(m.girlsTeams,[
     {field:'category',render:(r,a)=>manualSelect(r.category,girlsCategoryOptions,a)},{field:'categoryDetail',render:(r,a)=>manualInput(r.categoryDetail,'text',a+` maxlength="100" placeholder="Especificar si eligió Otras" ${r.category==='Otras'?'':'disabled'}`)},{field:'status',render:(r,a)=>manualSelect(r.status,status3,a)},{field:'players',render:(r,a)=>manualInput(r.players,'number',a+' min="0"')}
   ],'girlsTeams');
-  const practiceAdmin=isSndAdmin();
+  const practiceAdmin=can('manage_policy');
   const practiceHeaders=['Práctica cuidada','Estado'];
   const practiceRows=m.practices.map((row,index)=>`<tr><td><span class="manual-fixed-item">${escapeHtml(row.practice||'—')}</span></td><td>${manualSelect(row.status,index<2?yesNo:status3,`data-manual-array="practices" data-row-id="${escapeHtml(row.id)}" data-field="status"`)}</td></tr>`).join('');
   const inclusionRows=manualArrayRows(m.inclusion,[
     {field:'item',render:r=>`<span class="manual-fixed-item">${escapeHtml(r.item||'—')}</span>`},{field:'status',render:(r,a)=>manualSelect(r.status,inclusionStatus,a)},{field:'date',render:(r,a)=>manualInput(r.date,'date',a)}
   ],'inclusion',false,false);
   container.innerHTML=`
-    <details class="manual-section" data-manual-section="I. Designación de referente de cumplimiento" open><summary tabindex="-1">I. Designación de referente de cumplimiento <span class="manual-info" role="button" tabindex="0" aria-expanded="false" aria-label="Mostrar información de Designación de referente de cumplimiento">i</span></summary><aside class="manual-info-panel" hidden role="note"><strong>Información</strong><p>El club debe designar a una persona como referente de cumplimiento como una de las primeras acciones. Las funciones del o de la referente son:</p><ul><li>Llevar el registro de seguimiento de este Manual.</li><li>Asegurar el correcto archivo de los certificados obligatorios por ley (ver <button class="manual-section-link" type="button" data-link-section="III. Protección y prácticas cuidadas">III. Protección y prácticas cuidadas</button>).</li><li>Coordinar con ONFI todo lo pertinente a este Manual.</li></ul></aside><div class="manual-section-body">${manualBlock('Designación de referente de cumplimiento','Primer cuadro de seguimiento del Manual.',['Acción','Chequeo de cumplimiento'],trackingRows,'',can('write')?`<button class="btn-small" type="button" data-followup-edit>${followupEditing?'Guardar':'Editar'}</button>`:'')}</div></details>
-    <details class="manual-section" data-manual-section="II. Categoría y vigencia del carné"><summary tabindex="-1">II. Categoría y vigencia del carné <span class="manual-info" role="button" tabindex="0" aria-expanded="false" aria-label="Mostrar información de Categoría y vigencia del carné">i</span></summary><aside class="manual-info-panel" hidden role="note"><strong>Información</strong><p>Se debe registrar el nombre, las categorías a cargo y la fecha de vencimiento del carné de cada persona responsable.</p><p>En caso de que se detecten responsables con el carné vencido o sin la certificación correspondiente, el procedimiento indicado es:</p><ul><li>Informar a ONFI.</li><li>Generar acciones para regularizar la situación.</li></ul></aside><div class="manual-section-body">${manualBlock('II a) Vigencia del carné','Agregá una fila por cada categoría e indicá si es femenina o mixta.',['Nombre','Categoría a cargo','Club al que pertenece','Certificación ONFI','Licencia C','Fecha de vencimiento','Acciones'],staffRows,'trainingStaff')}
-      ${manualBlock('II b) Categorías del club o liga','Registrá las categorías que tiene el club o liga, el año de inicio y, cuando corresponda, el año de finalización. Los registros no se eliminan.',['Categoría','Año de inicio','Año de fin'],categoryRows,'categories')}</div></details>
+    <details class="manual-section" data-manual-section="I. Referente EDP" open><summary tabindex="-1">I. Referente EDP <span class="manual-info" role="button" tabindex="0" aria-expanded="false" aria-label="Mostrar información de Referente EDP">i</span></summary><aside class="manual-info-panel" hidden role="note"><strong>Información</strong><p>El club debe designar a una persona como Referente EDP como una de las primeras acciones. Las funciones del o de la referente son:</p><ul><li>Llevar el registro de seguimiento de este Manual.</li><li>Asegurar el correcto archivo de los certificados obligatorios por ley (ver <button class="manual-section-link" type="button" data-link-section="III. Protección y prácticas cuidadas">III. Protección y prácticas cuidadas</button>).</li><li>Coordinar con ONFI todo lo pertinente a este Manual.</li></ul></aside><div class="manual-section-body">${manualBlock('Referente EDP','Primer cuadro de seguimiento del Manual.',['Acción','Chequeo de cumplimiento'],trackingRows,'',can('write')?`<button class="btn-small" type="button" data-followup-edit>${followupEditing?'Guardar':'Editar'}</button>`:'')}</div></details>
+    <details class="manual-section" data-manual-section="II. Categoría y vigencia del carné OT"><summary tabindex="-1">II. Categoría y vigencia del carné OT <span class="manual-info" role="button" tabindex="0" aria-expanded="false" aria-label="Mostrar información de Categoría y vigencia del carné OT">i</span></summary><aside class="manual-info-panel" hidden role="note"><strong>Información</strong><p>Se debe registrar el nombre, las categorías a cargo y la fecha de vencimiento del carné de cada persona responsable.</p><p>En caso de que se detecten responsables con el carné vencido o sin la certificación correspondiente, el procedimiento indicado es:</p><ul><li>Informar a ONFI.</li><li>Generar acciones para regularizar la situación.</li></ul></aside><div class="manual-section-body">${manualBlock('Vigencia del carné OT','Agregá una fila por cada categoría e indicá si es femenina o mixta.',['Nombre','Categoría a cargo','Club al que pertenece','Licencia ONFI','Fecha de vencimiento','Acciones'],staffRows,'trainingStaff')}
+      ${manualBlock('Categorías del club o liga','Registrá las categorías que tiene el club o liga, el año de inicio y, cuando corresponda, el año de finalización. Los registros no se eliminan.',['Categoría','Año de inicio','Año de fin'],categoryRows,'categories')}</div></details>
     <details class="manual-section" data-manual-section="III. Protección y prácticas cuidadas"><summary tabindex="-1">III. Protección y prácticas cuidadas <span class="manual-info" role="button" tabindex="0" aria-expanded="false" aria-label="Mostrar información de Protección y prácticas cuidadas">i</span></summary><aside class="manual-info-panel" hidden role="note"><strong>Información</strong><p>Certificados: por ley, ONFI, la liga o el club deben solicitar a las personas que tratan directamente con niñas, niños y adolescentes la presentación de los certificados como requisito para la tarea.</p><p>Talleres: ONFI o la SND impulsan la realización de talleres vinculados a prácticas cuidadas.</p><p>Meta mínima: un (1) taller anual.</p></aside><div class="manual-section-body">
-      ${manualBlock('Certificados obligatorios por ley','Agregá una fila por cargo o persona.',['Cargo','Disponibilidad','Nombre','Buena conducta','Antecedentes judiciales','No inscripción en Registro de violadores','Acciones'],certificateRows,'certificates')}
-      ${manualBlock('Talleres y capacitaciones ONFI o SND','El administrador SND registra los talleres organizados por ONFI o SND —por ejemplo, de Unicef, convivencia u otro tema relevante para la política—. El club o liga únicamente completa la cantidad de participantes.',['Nombre del taller','Fecha','Participantes (N.º)'],workshopRows,'',practiceAdmin?'<button class="btn-small" type="button" data-add-snd-training>+ Agregar fila</button>':'')}
+      ${manualBlock('Certificados obligatorios por ley','Seleccioná el cargo y registrá siempre el nombre y documento de la persona. Si elegís “Otro”, especificá el cargo.',['Cargo','Disponibilidad','Nombre','Documento','Buena conducta','Antecedentes judiciales','No inscripción en Registro de violadores','Acciones'],certificateRows,'certificates')}
+      ${manualBlock('Talleres y capacitaciones ONFI o SND','El administrador SND registra los talleres organizados por ONFI o SND —por ejemplo, de Unicef, convivencia u otro tema relevante para la política—. El club o liga completa la cantidad de participantes.',['Nombre del taller','Fecha','Participantes (N.º)'],workshopRows,'',practiceAdmin?'<button class="btn-small" type="button" data-add-snd-training>+ Agregar fila</button>':'')}
       ${manualBlock('Prácticas cuidadas','Los clubes únicamente actualizan el estado. La SND puede agregar nuevas prácticas; las filas existentes no se eliminan.',practiceHeaders,practiceRows,practiceAdmin?'practices':'')}
     </div></details>
     <details class="manual-section" data-manual-section="IV. Género e inclusión de la diversidad"><summary tabindex="-1">IV. Género e inclusión de la diversidad <span class="manual-info" role="button" tabindex="0" aria-expanded="false" aria-label="Mostrar información de Género e inclusión de la diversidad">i</span></summary><aside class="manual-info-panel" hidden role="note"><strong>Información</strong><p>Registra el avance en la incorporación de las niñas como categorías propias.</p><p>Registra el avance en acciones que promueven la inclusión de la diversidad.</p></aside><div class="manual-section-body">
       ${manualBlock('Equipos de niñas','Registro por categoría.',['Categoría','Especificar categoría','Conformada','Cantidad de jugadoras','Acciones'],girlsRows,'girlsTeams')}
-      ${manualBlock('Inclusión de la diversidad','Estado de accesibilidad e infraestructura universal.',['Ítem','Estado','Fecha de logro'],inclusionRows,'inclusion')}
+      ${manualBlock('Inclusión de la diversidad','Estado de accesibilidad e instalaciones universal.',['Ítem','Estado','Fecha de logro'],inclusionRows,'inclusion')}
     </div></details>
-    <details class="manual-section" data-manual-section="V. Infraestructura y mantenimiento"><summary tabindex="-1">V. Infraestructura y mantenimiento <span class="manual-info" role="button" tabindex="0" aria-expanded="false" aria-label="Mostrar información de Infraestructura y mantenimiento">i</span></summary><aside class="manual-info-panel" hidden role="note"><strong>Información</strong><p>Se facilita un listado de infraestructura que aporta a la proyección a mediano y largo plazo.</p></aside><div class="manual-section-body">
-      ${manualBlock('Infraestructura y afines','Comparación de situación inicial y a los doce meses.',['Ítem','Situación inicial','Situación a los 12 meses'],infrastructureRows,'infrastructure')}
+    <details class="manual-section" data-manual-section="V. Instalaciones y mantenimiento"><summary tabindex="-1">V. Instalaciones y mantenimiento <span class="manual-info" role="button" tabindex="0" aria-expanded="false" aria-label="Mostrar información de Instalaciones y mantenimiento">i</span></summary><aside class="manual-info-panel" hidden role="note"><strong>Información</strong><p>Se facilita un listado de instalaciones que aporta a la proyección a mediano y largo plazo.</p></aside><div class="manual-section-body">
+      ${manualBlock('Instalaciones y afines','Comparación de situación inicial y a los doce meses.',['Ítem','Situación inicial','Situación a los 12 meses'],infrastructureRows,'infrastructure')}
       ${manualBlock('Mantenimiento básico','La tabla se amplía con nuevas filas.',['Tipo de mantenimiento','Especificar tipo','Frecuencia','Especificar frecuencia','Responsable designado'],basicRows,'basicMaintenance')}
       ${manualBlock('Mantenimiento preventivo','Se muestran únicamente los últimos 12 registros. Podés sumar mantenimientos adicionales.',['Tipo','Sector','Mes / período','Responsable designado','Nombre del responsable'],preventiveRows,'preventiveMaintenance')}
     </div></details>
     <p class="manual-save-note">Los cambios de los cuadros se guardan automáticamente para ${escapeHtml(club.name)}.</p>`;
-  if(!can('write'))container.querySelectorAll('input,select,button:not(.manual-section-link)').forEach(control=>control.disabled=true);
+  if(!can('write'))container.querySelectorAll('input,select,button:not(.manual-section-link)').forEach(control=>{if(!(control.matches('[data-add-snd-training]')&&isSndAdmin()))control.disabled=true;});
   container.querySelectorAll('[data-manual-scalar],[data-manual-array]').forEach(control=>control.addEventListener('change',()=>updateManualField(club,control)));
   container.querySelectorAll('[data-manual-array="girlsTeams"][data-field="category"]').forEach(control=>control.addEventListener('change',()=>{const detail=control.closest('tr')?.querySelector('[data-field="categoryDetail"]');if(detail)detail.disabled=control.value!=='Otras';}));
-  container.querySelectorAll('[data-manual-array="certificates"][data-field="availability"]').forEach(control=>control.addEventListener('change',()=>{const view=captureManualView(container);renderRequirements(club);restoreManualView(view);}));
+  container.querySelectorAll('[data-manual-array="certificates"][data-field="availability"],[data-manual-array="certificates"][data-field="roleType"]').forEach(control=>control.addEventListener('change',()=>{const view=captureManualView(container);renderRequirements(club);restoreManualView(view);}));
   container.querySelectorAll('[data-manual-array="preventiveMaintenance"][data-field="responsible"]').forEach(control=>control.addEventListener('change',()=>{const name=control.closest('tr')?.querySelector('[data-field="responsibleName"]');if(name)name.disabled=control.value!=='yes';}));
   container.querySelectorAll('[data-link-section]').forEach(button=>button.addEventListener('click',()=>goToRequirementSection(button.dataset.linkSection)));
   container.querySelector('[data-followup-edit]')?.addEventListener('click',()=>{followupEditing=!followupEditing;const view=captureManualView(container);renderRequirements(club);restoreManualView(view);});
@@ -1588,7 +1613,7 @@ function renderRequirements(club){
 function updateManualField(club,control){
   if(!can('write'))return;const m=club.manualTracking??=makeManualTracking();
   if(control.dataset.manualScalar){const [group,field]=control.dataset.manualScalar.split('.');if(m[group])m[group][field]=control.value;}
-  if(control.dataset.manualArray){const row=(m[control.dataset.manualArray]||[]).find(item=>item.id===control.dataset.rowId);if(row)row[control.dataset.field]=control.value;}
+  if(control.dataset.manualArray){const row=(m[control.dataset.manualArray]||[]).find(item=>item.id===control.dataset.rowId);if(row){row[control.dataset.field]=control.value;if(control.dataset.manualArray==='certificates'&&['roleType','roleOther'].includes(control.dataset.field))row.role=row.roleType==='Otro'?(row.roleOther||'Otro'):row.roleType;}}
   saveData();
 }
 function captureManualView(container){
@@ -1603,12 +1628,12 @@ function restoreManualView(view){
   requestAnimationFrame(()=>window.scrollTo({top:view.scrollY,left:0,behavior:'auto'}));
 }
 function addManualRow(club,collection,view){
-  if(!can('write'))return;if(collection==='practices'&&!isSndAdmin())return;const templates={
-    trainingStaff:{name:'',category:'',categoryType:'',clubId:'',onfi:'no',licenseC:'no',expiry:''},certificates:{role:'',availability:'present',name:'',goodConduct:'process',judicial:'process',registry:'process'},practices:{practice:'',status:'process'},categories:{category:'',startYear:'',endYear:''},workshopRecords:{trainingId:'',completed:'no',participants:''},
+  if(!can('write'))return;if(collection==='practices'&&!can('manage_policy'))return;const templates={
+    trainingStaff:{name:'',category:'',categoryType:'',clubId:'',onfi:'no',licenseC:'no',expiry:''},certificates:{role:'Otro',roleType:'Otro',roleOther:'',availability:'present',name:'',document:'',goodConduct:'process',judicial:'process',registry:'process'},practices:{practice:'',status:'process'},categories:{category:'',startYear:'',endYear:''},workshopRecords:{trainingId:'',completed:'no',participants:''},
     infrastructure:{item:'',initial:'no',after12:'no'},basicMaintenance:{type:'Otro',typeDetail:'',frequency:'Otro',frequencyDetail:'',responsible:'no'},correctiveMaintenance:{sector:'',date:'',detail:''},preventiveMaintenance:{type:'Preventivo mensual',sector:'',month:'',responsible:'no',responsibleName:''},
     girlsTeams:{category:'Sub 13',categoryDetail:'',status:'process',players:''},inclusion:{item:'',status:'not-planned',date:''}
   };if(!templates[collection])return;
-  if(['infrastructure','inclusion','practices'].includes(collection)){const question=collection==='infrastructure'?'Nombre del nuevo ítem de infraestructura:':collection==='inclusion'?'Nombre del nuevo ítem de inclusión:':'Texto de la nueva práctica cuidada:';const label=prompt(question,'');if(label===null||!label.trim())return;if(collection==='practices')templates[collection].practice=label.trim();else templates[collection].item=label.trim();}
+  if(['infrastructure','inclusion','practices'].includes(collection)){const question=collection==='infrastructure'?'Nombre del nuevo ítem de instalaciones:':collection==='inclusion'?'Nombre del nuevo ítem de inclusión:':'Texto de la nueva práctica cuidada:';const label=prompt(question,'');if(label===null||!label.trim())return;if(collection==='practices')templates[collection].practice=label.trim();else templates[collection].item=label.trim();}
   club.manualTracking[collection].push({id:uid('manual'),...templates[collection]});saveData();renderRequirements(club);restoreManualView(view);
 }
 function removeManualRow(club,collection,rowId,view){
@@ -1622,7 +1647,6 @@ function openStaffFormationModal(club,rowId){
   document.getElementById('staffFormationName').value=row.name||'';
   document.getElementById('staffFormationCategory').value=row.category||'';
     document.getElementById('staffFormationOnfi').value=row.onfi||'no';
-  document.getElementById('staffFormationLicense').value=row.licenseC||'no';
   document.getElementById('staffFormationClub').value=club.name||'';
   document.getElementById('staffFormationExpiry').value=row.expiry||row.date||'';
   const modal=document.getElementById('staffFormationModal'),manualContainer=document.getElementById('requisitosAccordion');
@@ -1637,7 +1661,6 @@ document.getElementById('staffFormationForm').addEventListener('submit',event=>{
     name:document.getElementById('staffFormationName').value.trim(),
     category:document.getElementById('staffFormationCategory').value.trim(),
     onfi:document.getElementById('staffFormationOnfi').value,
-    licenseC:document.getElementById('staffFormationLicense').value,
     expiry:document.getElementById('staffFormationExpiry').value
   });
   const modal=document.getElementById('staffFormationModal'),view=modal.dataset.manualView?JSON.parse(modal.dataset.manualView):null;
@@ -1656,26 +1679,25 @@ function calendarStatus(status){return status==='completada'?['Completada','clos
 function incidentStatus(status){return status==='cerrado'?['Cerrado','closed']:status==='seguimiento'?['En seguimiento','follow']:['Abierto','next'];}
 function emptyRow(columns,message){return `<tr><td colspan="${columns}" style="text-align:center;padding:28px;color:var(--text-600);">${escapeHtml(message)}</td></tr>`;}
 function renderDocuments(club){
-  const global=!club,scopeClubs=global?db.clubs:[club],body=document.getElementById('documentsTableBody'),table=body.closest('table'),docs=scopeClubs.flatMap(scopeClub=>(scopeClub.documents||[]).map(item=>({...item,_clubId:scopeClub.id,_clubName:scopeClub.name})));
-  document.getElementById('newDocumentBtn').classList.toggle('hidden',global);table.querySelector('thead').innerHTML=`<tr>${global?'<th>Club</th>':''}<th>Documento</th><th>Tipo</th><th>Fecha</th><th>Vencimiento</th><th>Estado</th><th>Acciones</th></tr>`;
-  body.innerHTML=docs.length?docs.map(doc=>{const [label,css]=documentStatus(effectiveDocumentStatus(doc));return `<tr>${global?`<td><b>${escapeHtml(doc._clubName)}</b></td>`:''}<td><b>${escapeHtml(doc.title)}</b><br><span style="font-size:11px;color:var(--text-600);">${escapeHtml(doc.fileName||'Sin archivo')}</span></td><td>${escapeHtml(doc.type)}</td><td>${formatDate(doc.date)}</td><td>${formatDate(doc.expiry)}</td><td><span class="tag ${css}">${label}</span></td><td><div class="club-row-actions">${doc.fileData?`<button class="btn-small" data-doc-action="download" data-id="${doc.id}" data-club-id="${doc._clubId}">Descargar</button>`:''}<button class="btn-small" data-doc-action="edit" data-id="${doc.id}" data-club-id="${doc._clubId}">Editar</button><button class="btn-small btn-danger" data-doc-action="delete" data-id="${doc.id}" data-club-id="${doc._clubId}">Eliminar</button></div></td></tr>`;}).join(''):emptyRow(global?7:6,'Todavía no hay documentos cargados.');
+  const global=!club,editable=can('write'),scopeClubs=global?db.clubs:[club],body=document.getElementById('documentsTableBody'),table=body.closest('table'),docs=scopeClubs.flatMap(scopeClub=>(scopeClub.documents||[]).map(item=>({...item,_clubId:scopeClub.id,_clubName:scopeClub.name})));
+  document.getElementById('newDocumentBtn').classList.toggle('hidden',global||!editable);table.querySelector('thead').innerHTML=`<tr>${global?'<th>Club</th>':''}<th>Documento</th><th>Tipo</th><th>Fecha</th><th>Vencimiento</th><th>Estado</th><th>Acciones</th></tr>`;
+  body.innerHTML=docs.length?docs.map(doc=>{const [label,css]=documentStatus(effectiveDocumentStatus(doc));return `<tr>${global?`<td><b>${escapeHtml(doc._clubName)}</b></td>`:''}<td><b>${escapeHtml(doc.title)}</b><br><span style="font-size:11px;color:var(--text-600);">${escapeHtml(doc.fileName||'Sin archivo')}</span></td><td>${escapeHtml(doc.type)}</td><td>${formatDate(doc.date)}</td><td>${formatDate(doc.expiry)}</td><td><span class="tag ${css}">${label}</span></td><td><div class="club-row-actions">${doc.fileData?`<button class="btn-small" data-doc-action="download" data-id="${doc.id}" data-club-id="${doc._clubId}">Descargar</button>`:''}${editable?`<button class="btn-small" data-doc-action="edit" data-id="${doc.id}" data-club-id="${doc._clubId}">Editar</button><button class="btn-small btn-danger" data-doc-action="delete" data-id="${doc.id}" data-club-id="${doc._clubId}">Eliminar</button>`:`<button class="btn-small" data-doc-action="view" data-id="${doc.id}" data-club-id="${doc._clubId}">Ver</button>`}</div></td></tr>`;}).join(''):emptyRow(global?7:6,'Todavía no hay documentos cargados.');
   body.querySelectorAll('button').forEach(button=>button.addEventListener('click',()=>handleDocumentAction(button.dataset.docAction,button.dataset.id,button.dataset.clubId)));
 }
 function renderTrainings(){
   const body=document.getElementById('trainingsTableBody');if(!body)return;
-  const allowed=isSndAdmin();document.getElementById('newTrainingBtn').classList.toggle('hidden',!allowed);
-  if(!allowed){body.innerHTML='';return;}
+  const editable=isSndAdmin();document.getElementById('newTrainingBtn').classList.toggle('hidden',!editable);
   const items=db.sndTrainings||[];
-  body.innerHTML=items.length?items.map(item=>`<tr><td><b>${escapeHtml(item.type)}</b></td><td>${formatDate(item.date)}</td><td>${escapeHtml(item.participants)}</td><td>${escapeHtml(item.topics||'—')}</td><td><div class="club-row-actions"><button class="btn-small" data-training-action="edit" data-id="${item.id}">Editar</button><button class="btn-small btn-danger" data-training-action="delete" data-id="${item.id}">Eliminar</button></div></td></tr>`).join(''):emptyRow(5,'Todavía no hay capacitaciones dictadas por la SND.');
+  body.innerHTML=items.length?items.map(item=>`<tr><td><b>${escapeHtml(item.type)}</b></td><td>${formatDate(item.date)}</td><td>${escapeHtml(item.participants)}</td><td>${escapeHtml(item.topics||'—')}</td><td><div class="club-row-actions">${editable?`<button class="btn-small" data-training-action="edit" data-id="${item.id}">Editar</button><button class="btn-small btn-danger" data-training-action="delete" data-id="${item.id}">Eliminar</button>`:`<button class="btn-small" data-training-action="view" data-id="${item.id}">Ver</button>`}</div></td></tr>`).join(''):emptyRow(5,'Todavía no hay capacitaciones dictadas por la SND.');
   body.querySelectorAll('button').forEach(button=>button.addEventListener('click',()=>handleTrainingAction(button.dataset.trainingAction,button.dataset.id)));
 }
 function renderCalendar(club){
-  const global=!club,scopeClubs=global?db.clubs:[club],target=document.getElementById('calendarList'),items=scopeClubs.flatMap(scopeClub=>(scopeClub.calendar||[]).map(item=>({...item,_clubId:scopeClub.id,_clubName:scopeClub.name}))).sort((a,b)=>a.date.localeCompare(b.date));document.getElementById('newCalendarBtn').classList.toggle('hidden',global);
-  target.innerHTML=items.length?items.map(item=>{const date=new Date(item.date+'T12:00:00'),day=String(date.getDate()).padStart(2,'0'),month=date.toLocaleDateString('es-UY',{month:'short'}).replace('.',''),[label,css]=calendarStatus(item.status);return `<div class="date-item"><div class="date-box"><b>${day}</b><span>${escapeHtml(month)}</span></div><div class="li-text"><b>${escapeHtml(item.title)}</b><span>${global?'<b>'+escapeHtml(item._clubName)+'</b> · ':''}${escapeHtml(item.type)}${item.time?' · '+escapeHtml(item.time):''}${item.location?' · '+escapeHtml(item.location):''}</span></div><div class="pill ${css}">${label}</div><div class="club-row-actions"><button class="btn-small" data-calendar-action="edit" data-id="${item.id}" data-club-id="${item._clubId}">Editar</button><button class="btn-small btn-danger" data-calendar-action="delete" data-id="${item.id}" data-club-id="${item._clubId}">Eliminar</button></div></div>`;}).join(''):'<p style="text-align:center;padding:28px;color:var(--text-600);">Todavía no hay actividades cargadas.</p>';target.querySelectorAll('button').forEach(button=>button.addEventListener('click',()=>handleCalendarAction(button.dataset.calendarAction,button.dataset.id,button.dataset.clubId)));
+  const global=!club,editable=can('write'),scopeClubs=global?db.clubs:[club],target=document.getElementById('calendarList'),items=scopeClubs.flatMap(scopeClub=>(scopeClub.calendar||[]).map(item=>({...item,_clubId:scopeClub.id,_clubName:scopeClub.name}))).sort((a,b)=>a.date.localeCompare(b.date));document.getElementById('newCalendarBtn').classList.toggle('hidden',global||!editable);
+  target.innerHTML=items.length?items.map(item=>{const date=new Date(item.date+'T12:00:00'),day=String(date.getDate()).padStart(2,'0'),month=date.toLocaleDateString('es-UY',{month:'short'}).replace('.',''),[label,css]=calendarStatus(item.status);return `<div class="date-item"><div class="date-box"><b>${day}</b><span>${escapeHtml(month)}</span></div><div class="li-text"><b>${escapeHtml(item.title)}</b><span>${global?'<b>'+escapeHtml(item._clubName)+'</b> · ':''}${escapeHtml(item.type)}${item.time?' · '+escapeHtml(item.time):''}${item.location?' · '+escapeHtml(item.location):''}</span></div><div class="pill ${css}">${label}</div><div class="club-row-actions">${editable?`<button class="btn-small" data-calendar-action="edit" data-id="${item.id}" data-club-id="${item._clubId}">Editar</button><button class="btn-small btn-danger" data-calendar-action="delete" data-id="${item.id}" data-club-id="${item._clubId}">Eliminar</button>`:`<button class="btn-small" data-calendar-action="view" data-id="${item.id}" data-club-id="${item._clubId}">Ver</button>`}</div></div>`;}).join(''):'<p style="text-align:center;padding:28px;color:var(--text-600);">Todavía no hay actividades cargadas.</p>';target.querySelectorAll('button').forEach(button=>button.addEventListener('click',()=>handleCalendarAction(button.dataset.calendarAction,button.dataset.id,button.dataset.clubId)));
 }
 function renderIncidents(club){
-  const global=!club,scopeClubs=global?db.clubs:[club],body=document.getElementById('incidentsTableBody'),table=body.closest('table'),items=scopeClubs.flatMap(scopeClub=>(scopeClub.incidents||[]).map(item=>({...item,_clubId:scopeClub.id,_clubName:scopeClub.name}))).sort((a,b)=>b.date.localeCompare(a.date));document.getElementById('newIncidentBtn').classList.toggle('hidden',global);table.querySelector('thead').innerHTML=`<tr>${global?'<th>Club</th>':''}<th>Fecha</th><th>Carteles / tótem</th><th>Lugar</th><th>Descripción</th><th>Estado</th><th>Acciones</th></tr>`;
-  body.innerHTML=items.length?items.map(item=>{const [label,css]=incidentStatus(item.status),signs=item.signTypes?.length?item.signTypes:[item.type||'Cartelería'];return `<tr>${global?`<td><b>${escapeHtml(item._clubName)}</b></td>`:''}<td>${formatDate(item.date)}</td><td><div class="incident-signs">${signs.map(sign=>`<span class="incident-sign">${escapeHtml(sign)}</span>`).join('')}</div></td><td>${escapeHtml(item.place)}</td><td>${escapeHtml(item.description)}</td><td><span class="pill ${css}">${label}</span></td><td><div class="club-row-actions"><button class="btn-small" data-incident-action="edit" data-id="${item.id}" data-club-id="${item._clubId}">Editar</button><button class="btn-small btn-danger" data-incident-action="delete" data-id="${item.id}" data-club-id="${item._clubId}">Eliminar</button></div></td></tr>`;}).join(''):emptyRow(global?7:6,'Todavía no hay reclamos registrados.');body.querySelectorAll('button').forEach(button=>button.addEventListener('click',()=>handleIncidentAction(button.dataset.incidentAction,button.dataset.id,button.dataset.clubId)));
+  const global=!club,editable=canManageIncidents(),scopeClubs=global?db.clubs:[club],body=document.getElementById('incidentsTableBody'),table=body.closest('table'),items=scopeClubs.flatMap(scopeClub=>(scopeClub.incidents||[]).map(item=>({...item,_clubId:scopeClub.id,_clubName:scopeClub.name}))).sort((a,b)=>b.date.localeCompare(a.date));document.getElementById('newIncidentBtn').classList.toggle('hidden',global||!editable);table.querySelector('thead').innerHTML=`<tr>${global?'<th>Club</th>':''}<th>Fecha</th><th>Carteles / tótem</th><th>Lugar</th><th>Descripción</th><th>Estado</th><th>Acciones</th></tr>`;
+  body.innerHTML=items.length?items.map(item=>{const [label,css]=incidentStatus(item.status),signs=item.signTypes?.length?item.signTypes:[item.type||'Cartelería'];return `<tr>${global?`<td><b>${escapeHtml(item._clubName)}</b></td>`:''}<td>${formatDate(item.date)}</td><td><div class="incident-signs">${signs.map(sign=>`<span class="incident-sign">${escapeHtml(sign)}</span>`).join('')}</div></td><td>${escapeHtml(item.place)}</td><td>${escapeHtml(item.description)}</td><td><span class="pill ${css}">${label}</span></td><td><div class="club-row-actions">${editable?`<button class="btn-small" data-incident-action="edit" data-id="${item.id}" data-club-id="${item._clubId}">Editar</button><button class="btn-small btn-danger" data-incident-action="delete" data-id="${item.id}" data-club-id="${item._clubId}">Eliminar</button>`:`<button class="btn-small" data-incident-action="view" data-id="${item.id}" data-club-id="${item._clubId}">Ver</button>`}</div></td></tr>`;}).join(''):emptyRow(global?7:6,'Todavía no hay reclamos registrados.');body.querySelectorAll('button').forEach(button=>button.addEventListener('click',()=>handleIncidentAction(button.dataset.incidentAction,button.dataset.id,button.dataset.clubId)));
 }
 function formatAccess(value){if(!value)return 'Nunca';return new Date(value).toLocaleString('es-UY',{dateStyle:'short',timeStyle:'short'});}
 function renderUsers(club){
@@ -1688,13 +1710,13 @@ function renderIndicators(club){
   document.getElementById('indicatorScopeLabel').textContent=global?'Indicadores globales de todos los clubes':'Indicadores de '+club.name;
   if(global){labels[0].textContent='Todos los clubes y ligas';labels[1].textContent='Promedio nacional';values[0].textContent=national+'%';values[1].textContent=national+'%';}else{const pct=compliance(club);labels[0].textContent='Mi club o liga';labels[1].textContent='Promedio nacional';values[0].textContent=pct+'%';values[1].textContent=national+'%';}
   const primaryValue=global?national:compliance(club),ring=document.getElementById('indicatorMainRing'),ringValue=document.getElementById('indicatorMainRingValue');if(ring&&ringValue){ring.style.setProperty('--value',primaryValue+'%');ring.style.setProperty('--ring-color',primaryValue>=80?'var(--teal-500)':primaryValue>=50?'var(--amber)':'var(--red)');ringValue.textContent=primaryValue+'%';ring.setAttribute('aria-label',`${global?'Promedio nacional':'Cumplimiento de '+club.name}: ${primaryValue}%`);document.getElementById('indicatorMainRingTitle').textContent=global?'Promedio nacional':'Cumplimiento de '+club.name;document.getElementById('indicatorMainRingText').textContent=primaryValue>=80?'Nivel de cumplimiento destacado.':primaryValue>=50?'El cumplimiento se encuentra en proceso.':'Hay estándares que requieren atención prioritaria.';}
-  const scopes=global?db.clubs:[club],manualItems=scopes.flatMap(item=>dashboardRequirementsForClub(item)),categoryDefinitions=[['Designación de referente de cumplimiento','I. Designación de referente de cumplimiento'],['Categoría y vigencia del carné','II. Categoría y vigencia del carné'],['Protección','III. Protección y prácticas cuidadas'],['Género e inclusión de la diversidad','IV. Género e inclusión de la diversidad'],['Infraestructura','V. Infraestructura y mantenimiento']],categoryValues=categoryDefinitions.map(([label,section])=>{const items=manualItems.filter(item=>item.section===section),completed=items.filter(item=>item.state==='ok').length;return {label,section,value:items.length?Math.round(completed/items.length*100):0};}),chart=document.getElementById('indicatorCategoryChart'),lines=document.getElementById('indicatorCategoryLines');
+  const scopes=global?db.clubs:[club],manualItems=scopes.flatMap(item=>dashboardRequirementsForClub(item)),categoryDefinitions=[['Referente EDP','I. Referente EDP'],['Categoría y vigencia del carné OT','II. Categoría y vigencia del carné OT'],['Protección','III. Protección y prácticas cuidadas'],['Género e inclusión de la diversidad','IV. Género e inclusión de la diversidad'],['Instalaciones','V. Instalaciones y mantenimiento']],categoryValues=categoryDefinitions.map(([label,section])=>{const items=manualItems.filter(item=>item.section===section),completed=items.filter(item=>item.state==='ok').length;return {label,section,value:items.length?Math.round(completed/items.length*100):0};}),chart=document.getElementById('indicatorCategoryChart'),lines=document.getElementById('indicatorCategoryLines');
   if(chart){chart.innerHTML=categoryValues.map(item=>`<button type="button" class="category-bar" data-requirement-section="${escapeHtml(item.section)}" title="Abrir ${escapeHtml(item.section)} en Estándares de cumplimiento"><span class="category-bar-value">${item.value}%</span><span class="category-bar-track"><span class="category-bar-fill" style="--bar:${item.value}%"></span></span><span class="category-bar-label">${escapeHtml(item.label)}</span></button>`).join('');chart.setAttribute('aria-label',categoryValues.map(item=>`${item.label}: ${item.value}%`).join('. '));chart.querySelectorAll('[data-requirement-section]').forEach(button=>button.addEventListener('click',()=>goToRequirementSection(button.dataset.requirementSection)));}
   if(lines){lines.innerHTML=categoryValues.map(item=>`<button type="button" class="indicator-category-line" data-requirement-section="${escapeHtml(item.section)}" title="Abrir ${escapeHtml(item.section)} en Estándares de cumplimiento"><span class="comp-row"><span class="comp-top"><span>${escapeHtml(item.label)}</span><span>${item.value}%</span></span><span class="comp-track"><span class="comp-fill" style="width:${item.value}%"></span></span></span></button>`).join('');lines.querySelectorAll('[data-requirement-section]').forEach(button=>button.addEventListener('click',()=>goToRequirementSection(button.dataset.requirementSection)));}
 }
 function indicatorCollection(){const club=selectedClub();return club?club.customIndicators:db.globalIndicators;}
 function renderCustomIndicators(){
-  const items=indicatorCollection(),body=document.getElementById('customIndicatorsTableBody');body.innerHTML=items.length?items.map(item=>`<tr><td><b>${escapeHtml(item.name)}</b><br><span style="font-size:11px;color:var(--text-600);">${escapeHtml(item.notes||'')}</span></td><td>${escapeHtml(item.value)} ${escapeHtml(item.unit||'')}</td><td>${item.target!==''&&item.target!=null?escapeHtml(item.target)+' '+escapeHtml(item.unit||''):'—'}</td><td>${statusBadge(item.status)}</td><td>${formatDate(item.date)}</td><td><div class="club-row-actions"><button class="btn-small" data-indicator-action="edit" data-id="${item.id}">Editar</button><button class="btn-small btn-danger" data-indicator-action="delete" data-id="${item.id}">Eliminar</button></div></td></tr>`).join(''):emptyRow(6,'Todavía no hay indicadores configurables en este nivel.');body.querySelectorAll('button').forEach(button=>button.addEventListener('click',()=>handleIndicatorAction(button.dataset.indicatorAction,button.dataset.id)));
+  const items=indicatorCollection(),editable=can('write'),body=document.getElementById('customIndicatorsTableBody');body.innerHTML=items.length?items.map(item=>`<tr><td><b>${escapeHtml(item.name)}</b><br><span style="font-size:11px;color:var(--text-600);">${escapeHtml(item.notes||'')}</span></td><td>${escapeHtml(item.value)} ${escapeHtml(item.unit||'')}</td><td>${item.target!==''&&item.target!=null?escapeHtml(item.target)+' '+escapeHtml(item.unit||''):'—'}</td><td>${statusBadge(item.status)}</td><td>${formatDate(item.date)}</td><td><div class="club-row-actions">${editable?`<button class="btn-small" data-indicator-action="edit" data-id="${item.id}">Editar</button><button class="btn-small btn-danger" data-indicator-action="delete" data-id="${item.id}">Eliminar</button>`:`<button class="btn-small" data-indicator-action="view" data-id="${item.id}">Ver</button>`}</div></td></tr>`).join(''):emptyRow(6,'Todavía no hay indicadores configurables en este nivel.');body.querySelectorAll('button').forEach(button=>button.addEventListener('click',()=>handleIndicatorAction(button.dataset.indicatorAction,button.dataset.id)));
 }
 
 /* ---------- Gestión de clubes ---------- */
@@ -1736,23 +1758,23 @@ function showNotice(message,type='ok'){
 }
 
 /* ---------- Documentos ---------- */
-function openDocumentModal(documentItem=null,clubId=null){
+function openDocumentModal(documentItem=null,clubId=null,viewOnly=false){
   document.getElementById('documentForm').reset();document.getElementById('documentError').textContent='';
-  document.getElementById('documentModalTitle').textContent=documentItem?'Editar documento':'Subir documento';
+  document.getElementById('documentModalTitle').textContent=viewOnly?'Ver documento':documentItem?'Editar documento':'Subir documento';
   document.getElementById('documentId').value=documentItem?.id||'';document.getElementById('documentTitle').value=documentItem?.title||'';document.getElementById('documentType').value=documentItem?.type||'Reglamento';document.getElementById('documentDate').value=documentItem?.date||new Date().toISOString().slice(0,10);document.getElementById('documentExpiry').value=documentItem?.expiry||'';document.getElementById('documentStatus').value=documentItem?.status||'vigente';
   document.getElementById('documentFileHint').textContent=documentItem?'(opcional para reemplazar)':'*';document.getElementById('currentFileLabel').textContent=documentItem?.fileName?`Archivo actual: ${documentItem.fileName}`:'';
-  document.getElementById('documentModal').dataset.clubId=clubId||selectedClub()?.id||'';document.getElementById('documentModal').classList.remove('hidden');setTimeout(()=>document.getElementById('documentTitle').focus(),0);
+  document.getElementById('documentModal').dataset.clubId=clubId||selectedClub()?.id||'';setFormViewMode('documentForm',viewOnly);document.getElementById('documentModal').classList.remove('hidden');setTimeout(()=>document.getElementById('documentTitle').focus(),0);
 }
 function handleDocumentAction(action,id,clubId=null){
   const club=db.clubs.find(item=>item.id===(clubId||selectedClub()?.id)),item=club?.documents.find(x=>x.id===id);if(!item)return;
-  if(action==='edit')openDocumentModal(item,club.id);
+  if(action==='edit')openDocumentModal(item,club.id);if(action==='view')openDocumentModal(item,club.id,true);
   if(action==='download'&&item.fileData){const link=document.createElement('a');link.href=item.fileData;link.download=item.fileName||item.title;link.click();}
   if(action==='delete'&&confirm(`¿Eliminar el documento “${item.title}”?`)){club.documents=club.documents.filter(x=>x.id!==id);saveData();renderAll();}
 }
 function fileToDataUrl(file){return new Promise((resolve,reject)=>{const reader=new FileReader();reader.onload=()=>resolve(reader.result);reader.onerror=()=>reject(reader.error);reader.readAsDataURL(file);});}
 document.getElementById('newDocumentBtn').addEventListener('click',()=>openDocumentModal());
 document.getElementById('documentForm').addEventListener('submit',async event=>{
-  event.preventDefault();const club=db.clubs.find(item=>item.id===document.getElementById('documentModal').dataset.clubId),id=document.getElementById('documentId').value,existing=club?.documents.find(x=>x.id===id),file=document.getElementById('documentFile').files[0],error=document.getElementById('documentError');error.textContent='';if(!club)return;
+  event.preventDefault();if(!can('write'))return;const club=db.clubs.find(item=>item.id===document.getElementById('documentModal').dataset.clubId),id=document.getElementById('documentId').value,existing=club?.documents.find(x=>x.id===id),file=document.getElementById('documentFile').files[0],error=document.getElementById('documentError');error.textContent='';if(!club)return;
   if(!existing&&!file){error.textContent='Seleccioná el archivo que querés subir.';return;}
   if(file&&file.size>1572864){error.textContent='El archivo supera 1,5 MB. Para esta demostración elegí uno más pequeño.';return;}
   try{
@@ -1764,16 +1786,17 @@ document.getElementById('documentForm').addEventListener('submit',async event=>{
 });
 
 /* ---------- Capacitación SND ---------- */
-function openTrainingModal(item=null,fromStandards=false){
-  if(!isSndAdmin())return;
-  document.getElementById('trainingForm').reset();document.getElementById('trainingModalTitle').textContent=item?'Editar capacitación':'Nueva capacitación';
+function openTrainingModal(item=null,fromStandards=false,viewOnly=false){
+  if(!isSndAdmin()&&!viewOnly)return;
+  document.getElementById('trainingForm').reset();document.getElementById('trainingModalTitle').textContent=viewOnly?'Ver capacitación':item?'Editar capacitación':'Nueva capacitación';
   document.getElementById('trainingId').value=item?.id||'';document.getElementById('trainingType').value=item?.type||'';document.getElementById('trainingDate').value=item?.date||new Date().toISOString().slice(0,10);document.getElementById('trainingParticipants').value=item?.participants??'';document.getElementById('trainingTopics').value=item?.topics||'';
   const participantsField=document.getElementById('trainingParticipantsField'),participantsInput=document.getElementById('trainingParticipants');participantsField.classList.toggle('hidden',fromStandards);participantsInput.required=!fromStandards;
-  document.getElementById('trainingModal').classList.remove('hidden');setTimeout(()=>document.getElementById('trainingType').focus(),0);
+  setFormViewMode('trainingForm',viewOnly);document.getElementById('trainingModal').classList.remove('hidden');setTimeout(()=>document.getElementById('trainingType').focus(),0);
 }
 function handleTrainingAction(action,id){
-  if(!isSndAdmin())return;
   const item=(db.sndTrainings||[]).find(x=>x.id===id);if(!item)return;
+  if(action==='view')openTrainingModal(item,false,true);
+  if(!isSndAdmin())return;
   if(action==='edit')openTrainingModal(item);
   if(action==='delete'&&confirm(`¿Eliminar la capacitación "${item.type}"?`)){db.sndTrainings=db.sndTrainings.filter(x=>x.id!==id);saveData();renderAll();}
 }
@@ -1786,35 +1809,35 @@ document.getElementById('trainingForm').addEventListener('submit',event=>{
 });
 
 /* ---------- Calendario ---------- */
-function openCalendarModal(item=null,clubId=null){
-  document.getElementById('calendarForm').reset();document.getElementById('calendarModalTitle').textContent=item?'Editar actividad':'Nueva actividad';
+function openCalendarModal(item=null,clubId=null,viewOnly=false){
+  document.getElementById('calendarForm').reset();document.getElementById('calendarModalTitle').textContent=viewOnly?'Ver actividad':item?'Editar actividad':'Nueva actividad';
   document.getElementById('calendarId').value=item?.id||'';document.getElementById('calendarTitle').value=item?.title||'';document.getElementById('calendarType').value=item?.type||'Actividad';document.getElementById('calendarDate').value=item?.date||new Date().toISOString().slice(0,10);document.getElementById('calendarTime').value=item?.time||'';document.getElementById('calendarStatus').value=item?.status||'pendiente';document.getElementById('calendarLocation').value=item?.location||'';document.getElementById('calendarNotes').value=item?.notes||'';
-  document.getElementById('calendarModal').dataset.clubId=clubId||selectedClub()?.id||'';document.getElementById('calendarModal').classList.remove('hidden');setTimeout(()=>document.getElementById('calendarTitle').focus(),0);
+  document.getElementById('calendarModal').dataset.clubId=clubId||selectedClub()?.id||'';setFormViewMode('calendarForm',viewOnly);document.getElementById('calendarModal').classList.remove('hidden');setTimeout(()=>document.getElementById('calendarTitle').focus(),0);
 }
 function handleCalendarAction(action,id,clubId=null){
   const club=db.clubs.find(item=>item.id===(clubId||selectedClub()?.id)),item=club?.calendar.find(x=>x.id===id);if(!item)return;
-  if(action==='edit')openCalendarModal(item,club.id);
+  if(action==='edit')openCalendarModal(item,club.id);if(action==='view')openCalendarModal(item,club.id,true);
   if(action==='delete'&&confirm(`¿Eliminar la actividad “${item.title}”?`)){club.calendar=club.calendar.filter(x=>x.id!==id);saveData();renderAll();}
 }
 document.getElementById('newCalendarBtn').addEventListener('click',()=>openCalendarModal());
 document.getElementById('calendarForm').addEventListener('submit',event=>{
-  event.preventDefault();const club=db.clubs.find(item=>item.id===document.getElementById('calendarModal').dataset.clubId),id=document.getElementById('calendarId').value,existing=club?.calendar.find(x=>x.id===id),values={title:document.getElementById('calendarTitle').value.trim(),type:document.getElementById('calendarType').value,date:document.getElementById('calendarDate').value,time:document.getElementById('calendarTime').value,status:document.getElementById('calendarStatus').value,location:document.getElementById('calendarLocation').value.trim(),notes:document.getElementById('calendarNotes').value.trim()};if(!club)return;
+  event.preventDefault();if(!can('write'))return;const club=db.clubs.find(item=>item.id===document.getElementById('calendarModal').dataset.clubId),id=document.getElementById('calendarId').value,existing=club?.calendar.find(x=>x.id===id),values={title:document.getElementById('calendarTitle').value.trim(),type:document.getElementById('calendarType').value,date:document.getElementById('calendarDate').value,time:document.getElementById('calendarTime').value,status:document.getElementById('calendarStatus').value,location:document.getElementById('calendarLocation').value.trim(),notes:document.getElementById('calendarNotes').value.trim()};if(!club)return;
   if(existing)Object.assign(existing,values);else{club.calendar.push({id:uid('calendar'),...values});addNotification('calendar','Nueva actividad programada',`${club.name} · ${values.title} · ${formatDate(values.date)}`,club.id);}saveData();closeModal('calendarModal');renderAll();
 });
 
 /* ---------- Incidentes ---------- */
-function openIncidentModal(item=null,clubId=null){
-  document.getElementById('incidentForm').reset();document.getElementById('incidentModalTitle').textContent=item?'Editar reclamo de cartelería':'Reportar reclamo de cartelería';
+function openIncidentModal(item=null,clubId=null,viewOnly=false){
+  document.getElementById('incidentForm').reset();document.getElementById('incidentModalTitle').textContent=viewOnly?'Ver reclamo de cartelería':item?'Editar reclamo de cartelería':'Reportar reclamo de cartelería';
   document.getElementById('incidentId').value=item?.id||'';document.getElementById('incidentDate').value=item?.date||new Date().toISOString().slice(0,10);document.getElementById('incidentType').value='Reclamo de cartelería';document.getElementById('incidentPlace').value=item?.place||'';document.getElementById('incidentStatus').value=item?.status||'abierto';document.getElementById('incidentDescription').value=item?.description||'';document.getElementById('incidentActions').value=item?.actions||'';
   const selectedSigns=new Set(item?.signTypes||[]);document.querySelectorAll('input[name="incidentSign"]').forEach(input=>input.checked=selectedSigns.has(input.value));document.getElementById('incidentPrepareEmail').checked=true;
-  document.getElementById('incidentModal').dataset.clubId=clubId||selectedClub()?.id||'';document.getElementById('incidentModal').classList.remove('hidden');setTimeout(()=>document.getElementById('incidentPlace').focus(),0);
+  document.getElementById('incidentModal').dataset.clubId=clubId||selectedClub()?.id||'';setFormViewMode('incidentForm',viewOnly);document.getElementById('incidentModal').classList.remove('hidden');setTimeout(()=>document.getElementById('incidentPlace').focus(),0);
 }
 function handleIncidentAction(action,id,clubId=null){
-  const club=db.clubs.find(item=>item.id===(clubId||selectedClub()?.id)),item=club?.incidents.find(x=>x.id===id);if(!item)return;if(action==='edit')openIncidentModal(item,club.id);if(action==='delete'&&confirm(`¿Eliminar el incidente del ${formatDate(item.date)}?`)){club.incidents=club.incidents.filter(x=>x.id!==id);saveData();renderAll();}
+  const club=db.clubs.find(item=>item.id===(clubId||selectedClub()?.id)),item=club?.incidents.find(x=>x.id===id);if(!item)return;if(action==='view')openIncidentModal(item,club.id,true);if(action==='edit'&&canManageIncidents())openIncidentModal(item,club.id);if(action==='delete'&&canManageIncidents()&&confirm(`¿Eliminar el incidente del ${formatDate(item.date)}?`)){club.incidents=club.incidents.filter(x=>x.id!==id);saveData();renderAll();}
 }
 document.getElementById('newIncidentBtn').addEventListener('click',()=>openIncidentModal());
 document.getElementById('incidentForm').addEventListener('submit',event=>{
-  event.preventDefault();const club=db.clubs.find(item=>item.id===document.getElementById('incidentModal').dataset.clubId),id=document.getElementById('incidentId').value,existing=club?.incidents.find(x=>x.id===id),signTypes=[...document.querySelectorAll('input[name="incidentSign"]:checked')].map(input=>input.value),values={date:document.getElementById('incidentDate').value,type:document.getElementById('incidentType').value,signTypes,place:document.getElementById('incidentPlace').value.trim(),status:document.getElementById('incidentStatus').value,description:document.getElementById('incidentDescription').value.trim(),actions:document.getElementById('incidentActions').value.trim()};if(!club)return;if(!signTypes.length){alert('Seleccioná al menos un cartel o tótem para el reclamo.');return;}const isNew=!existing;if(existing)Object.assign(existing,values);else{club.incidents.push({id:uid('incident'),...values});addNotification('incident','Nuevo reclamo de cartelería',`${club.name} · ${values.place}`,club.id);}saveData();closeModal('incidentModal');renderAll();prepareIncidentEmail(club,values);
+  event.preventDefault();if(!canManageIncidents())return;const club=db.clubs.find(item=>item.id===document.getElementById('incidentModal').dataset.clubId),id=document.getElementById('incidentId').value,existing=club?.incidents.find(x=>x.id===id),signTypes=[...document.querySelectorAll('input[name="incidentSign"]:checked')].map(input=>input.value),values={date:document.getElementById('incidentDate').value,type:document.getElementById('incidentType').value,signTypes,place:document.getElementById('incidentPlace').value.trim(),status:document.getElementById('incidentStatus').value,description:document.getElementById('incidentDescription').value.trim(),actions:document.getElementById('incidentActions').value.trim()};if(!club)return;if(!signTypes.length){alert('Seleccioná al menos un cartel o tótem para el reclamo.');return;}const isNew=!existing;if(existing)Object.assign(existing,values);else{club.incidents.push({id:uid('incident'),...values});addNotification('incident','Nuevo reclamo de cartelería',`${club.name} · ${values.place}`,club.id);}saveData();closeModal('incidentModal');renderAll();prepareIncidentEmail(club,values);
 });
 function prepareIncidentEmail(club,claim){
   const subject=`Nuevo reclamo de cartelería EDP — ${club.name}`,body=[`Se registró un nuevo reclamo de cartelería en el sistema EDP.`,``,`Club: ${club.name}`,`Fecha: ${formatDate(claim.date)}`,`Carteles / tótem: ${claim.signTypes.join(', ')}`,`Lugar: ${claim.place}`,`Estado: ${incidentStatus(claim.status)[0]}`,`Descripción: ${claim.description}`,`Medidas / seguimiento: ${claim.actions||'Sin información'}`,``,`Este mensaje fue preparado por la demostración local del Panel EDP.`].join('\n');
@@ -1823,7 +1846,7 @@ function prepareIncidentEmail(club,claim){
 
 /* ---------- Usuarios y cuentas de acceso ---------- */
 function openUserModal(user=null){
-  document.getElementById('userForm').reset();document.getElementById('managedUserError').textContent='';document.getElementById('userModalTitle').textContent=user?'Editar usuario — solo estado':'Nuevo usuario';document.getElementById('managedUserId').value=user?.id||'';document.getElementById('managedUserName').value=user?.name||'';document.getElementById('managedUserEmail').value=user?.email||'';document.getElementById('managedUserRole').value=user?.role||'Administrador de club';document.getElementById('managedUserStatus').value=String(user?.active!==false);document.getElementById('managedUserPassword').value='';document.getElementById('managedUserPasswordHint').textContent=user?'(opcional para cambiar)':'*';
+  document.getElementById('userForm').reset();document.getElementById('managedUserError').textContent='';document.getElementById('userModalTitle').textContent=user?'Editar usuario — solo estado':'Nuevo usuario';document.getElementById('managedUserId').value=user?.id||'';document.getElementById('managedUserName').value=user?.name||'';document.getElementById('managedUserEmail').value=user?.email||'';document.getElementById('managedUserRole').value=user?.role||'Persona administradora del club';document.getElementById('managedUserStatus').value=String(user?.active!==false);document.getElementById('managedUserPassword').value='';document.getElementById('managedUserPasswordHint').textContent=user?'(opcional para cambiar)':'*';
   ['managedUserName','managedUserEmail','managedUserRole','managedUserPassword'].forEach(id=>{document.getElementById(id).closest('.field').classList.toggle('hidden',!!user);});
   document.getElementById('userModal').classList.remove('hidden');setTimeout(()=>document.getElementById(user?'managedUserStatus':'managedUserName').focus(),0);
 }
@@ -1840,17 +1863,17 @@ document.getElementById('userForm').addEventListener('submit',async event=>{
 });
 
 /* ---------- Indicadores configurables ---------- */
-function openIndicatorModal(item=null){
-  document.getElementById('indicatorForm').reset();document.getElementById('indicatorModalTitle').textContent=item?'Editar indicador':'Agregar indicador';document.getElementById('indicatorId').value=item?.id||'';document.getElementById('indicatorName').value=item?.name||'';document.getElementById('indicatorValue').value=item?.value??'';document.getElementById('indicatorUnit').value=item?.unit||'';document.getElementById('indicatorTarget').value=item?.target??'';document.getElementById('indicatorStatus').value=item?.status||'ok';document.getElementById('indicatorDate').value=item?.date||new Date().toISOString().slice(0,10);document.getElementById('indicatorNotes').value=item?.notes||'';document.getElementById('indicatorScopeNotice').textContent=isAllSelected()?'Este indicador se guardará como indicador global.':`Este indicador se guardará para ${selectedClub().name}.`;document.getElementById('indicatorModal').classList.remove('hidden');setTimeout(()=>document.getElementById('indicatorName').focus(),0);
+function openIndicatorModal(item=null,viewOnly=false){
+  document.getElementById('indicatorForm').reset();document.getElementById('indicatorModalTitle').textContent=viewOnly?'Ver indicador':item?'Editar indicador':'Agregar indicador';document.getElementById('indicatorId').value=item?.id||'';document.getElementById('indicatorName').value=item?.name||'';document.getElementById('indicatorValue').value=item?.value??'';document.getElementById('indicatorUnit').value=item?.unit||'';document.getElementById('indicatorTarget').value=item?.target??'';document.getElementById('indicatorStatus').value=item?.status||'ok';document.getElementById('indicatorDate').value=item?.date||new Date().toISOString().slice(0,10);document.getElementById('indicatorNotes').value=item?.notes||'';document.getElementById('indicatorScopeNotice').textContent=viewOnly?'Vista de solo lectura.':isAllSelected()?'Este indicador se guardará como indicador global.':`Este indicador se guardará para ${selectedClub().name}.`;setFormViewMode('indicatorForm',viewOnly);document.getElementById('indicatorModal').classList.remove('hidden');setTimeout(()=>document.getElementById('indicatorName').focus(),0);
 }
-function handleIndicatorAction(action,id){const collection=indicatorCollection(),item=collection.find(x=>x.id===id);if(!item)return;if(action==='edit')openIndicatorModal(item);if(action==='delete'&&confirm(`¿Eliminar el indicador “${item.name}”?`)){const index=collection.findIndex(x=>x.id===id);collection.splice(index,1);saveData();renderAll();}}
+function handleIndicatorAction(action,id){const collection=indicatorCollection(),item=collection.find(x=>x.id===id);if(!item)return;if(action==='view')openIndicatorModal(item,true);if(action==='edit'&&can('write'))openIndicatorModal(item);if(action==='delete'&&can('write')&&confirm(`¿Eliminar el indicador “${item.name}”?`)){const index=collection.findIndex(x=>x.id===id);collection.splice(index,1);saveData();renderAll();}}
 document.getElementById('newIndicatorBtn').addEventListener('click',()=>openIndicatorModal());
-document.getElementById('indicatorForm').addEventListener('submit',event=>{event.preventDefault();const collection=indicatorCollection(),id=document.getElementById('indicatorId').value,existing=collection.find(x=>x.id===id),values={name:document.getElementById('indicatorName').value.trim(),value:Number(document.getElementById('indicatorValue').value),unit:document.getElementById('indicatorUnit').value.trim(),target:document.getElementById('indicatorTarget').value===''?'':Number(document.getElementById('indicatorTarget').value),status:document.getElementById('indicatorStatus').value,date:document.getElementById('indicatorDate').value,notes:document.getElementById('indicatorNotes').value.trim()};if(existing)Object.assign(existing,values);else collection.push({id:uid('indicator'),...values});saveData();closeModal('indicatorModal');renderAll();});
+document.getElementById('indicatorForm').addEventListener('submit',event=>{event.preventDefault();if(!can('write'))return;const collection=indicatorCollection(),id=document.getElementById('indicatorId').value,existing=collection.find(x=>x.id===id),values={name:document.getElementById('indicatorName').value.trim(),value:Number(document.getElementById('indicatorValue').value),unit:document.getElementById('indicatorUnit').value.trim(),target:document.getElementById('indicatorTarget').value===''?'':Number(document.getElementById('indicatorTarget').value),status:document.getElementById('indicatorStatus').value,date:document.getElementById('indicatorDate').value,notes:document.getElementById('indicatorNotes').value.trim()};if(existing)Object.assign(existing,values);else collection.push({id:uid('indicator'),...values});saveData();closeModal('indicatorModal');renderAll();});
 
 /* ---------- Catálogo editable de requisitos ---------- */
 function updateRequirementScopeNotice(){const scope=document.getElementById('requirementScope').value,notice=document.getElementById('requirementScopeNotice'),editing=!!document.getElementById('requirementId').value;notice.textContent=scope==='all'?(editing?'La definición se actualizará en todos los clubes, conservando el estado particular de cada uno.':'El nuevo requisito se agregará a todos los clubes; en los demás quedará inicialmente pendiente.'):'El cambio se aplicará solamente al club o liga seleccionado.';}
 function openRequirementModal(item=null,clubId=null){
-  const club=selectedClub()||db.clubs.find(scopeClub=>scopeClub.id===clubId)||db.clubs[0];if(!club)return;document.getElementById('requirementModal').dataset.clubId=club.id;document.getElementById('requirementForm').reset();document.getElementById('requirementModalTitle').textContent=item?'Editar requisito':'Agregar requisito';document.getElementById('requirementId').value=item?.id||'';document.getElementById('requirementCategory').value=item?.cat||'Designación de referente de cumplimiento';document.getElementById('requirementName').value=item?.nombre||'';document.getElementById('requirementStatus').value=item?.estado||'bad';document.getElementById('requirementWeight').value=item?.weight||1;document.getElementById('requirementMandatory').value=String(item?.mandatory!==false);document.getElementById('requirementDescription').value=item?.description||'';document.getElementById('requirementDetail').value=item?.detalle||'';const isNational=currentSession?.scope==='national';document.getElementById('requirementScopeField').classList.toggle('hidden',!isNational);document.getElementById('requirementScope').value=isNational?'all':'current';document.getElementById('deleteRequirementBtn').classList.toggle('hidden',!item);updateRequirementScopeNotice();document.getElementById('requirementModal').classList.remove('hidden');setTimeout(()=>document.getElementById('requirementName').focus(),0);
+  const club=selectedClub()||db.clubs.find(scopeClub=>scopeClub.id===clubId)||db.clubs[0];if(!club)return;document.getElementById('requirementModal').dataset.clubId=club.id;document.getElementById('requirementForm').reset();document.getElementById('requirementModalTitle').textContent=item?'Editar requisito':'Agregar requisito';document.getElementById('requirementId').value=item?.id||'';document.getElementById('requirementCategory').value=item?.cat||'Referente EDP';document.getElementById('requirementName').value=item?.nombre||'';document.getElementById('requirementStatus').value=item?.estado||'bad';document.getElementById('requirementWeight').value=item?.weight||1;document.getElementById('requirementMandatory').value=String(item?.mandatory!==false);document.getElementById('requirementDescription').value=item?.description||'';document.getElementById('requirementDetail').value=item?.detalle||'';const isNational=currentSession?.scope==='national';document.getElementById('requirementScopeField').classList.toggle('hidden',!isNational);document.getElementById('requirementScope').value=isNational?'all':'current';document.getElementById('deleteRequirementBtn').classList.toggle('hidden',!item);updateRequirementScopeNotice();document.getElementById('requirementModal').classList.remove('hidden');setTimeout(()=>document.getElementById('requirementName').focus(),0);
 }
 function openRequirementDetail(item,club){
   if(!item||!club)return;
@@ -1864,6 +1887,7 @@ function openRequirementDetail(item,club){
     return `<tr><td><label for="evidence_${index}">${escapeHtml(entry.label)}</label></td><td><input id="evidence_${index}" data-evidence-index="${index}" type="${entry.type==='date'?'date':'text'}" value="${escapeHtml(entry.value||'')}" ${entry.type==='text'?'maxlength="250"':''}></td></tr>`;
   }).join('')}</tbody></table>`;
   document.getElementById('requirementCheckActions').classList.remove('hidden');
+  setFormViewMode('requirementCheckForm',!can('write'));
   document.getElementById('requirementDetailModal').classList.remove('hidden');
 }
 function openGlobalRequirementDetail(id){
@@ -1882,7 +1906,7 @@ function handleRequirementAction(action,id,clubId=null){
   if(action==='edit')openRequirementModal(item,club.id);
 }
 document.getElementById('requirementCheckForm').addEventListener('submit',event=>{
-  event.preventDefault();
+  event.preventDefault();if(!can('write'))return;
   const club=db.clubs.find(item=>item.id===document.getElementById('requirementCheckClubId').value),requirement=club?.requirements.find(item=>item.id===document.getElementById('requirementCheckId').value);if(!requirement)return;
   const checked=document.querySelector('#requirementCheckContent input[name="sheetStatus"]:checked');if(checked)requirement.estado=checked.value;
   document.querySelectorAll('#requirementCheckContent [data-evidence-index]').forEach(input=>{const evidence=requirement.evidence[Number(input.dataset.evidenceIndex)];if(evidence)evidence.value=input.value.trim();});

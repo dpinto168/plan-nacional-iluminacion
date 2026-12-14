@@ -16,7 +16,7 @@ Ruta esperada del sitio:
 - Participación de niños y niñas en baby fútbol.
 - Contexto territorial y socioeconómico.
 - Escuelas públicas DGEIP y matrícula de 1° a 6° por departamento.
-- Filtros por departamento, localidad, liga, club, proyecto y prioridad.
+- Filtros por departamento, localidad, liga, club, iluminación, quintil de contexto (DGEIP), tiempo educativo ampliado (ANEP) y eje Ruta 26.
 
 ## Fuentes
 
